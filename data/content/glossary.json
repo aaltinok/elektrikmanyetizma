@@ -1,0 +1,106 @@
+[
+  {
+    "terim": "Akım şiddeti",
+    "tanim": "Birim zamanda iletkenin kesitinden geçen yük miktarı (I = q/t, birim: A)."
+  },
+  {
+    "terim": "Potansiyel fark",
+    "tanim": "Birim yük başına yapılan iş (V = W/q, birim: V)."
+  },
+  {
+    "terim": "Direnç",
+    "tanim": "Maddenin akıma gösterdiği zorluk (R = ρℓ/A, birim: Ω)."
+  },
+  {
+    "terim": "Özdirenç",
+    "tanim": "Maddenin cinsine ve sıcaklığına bağlı direnç özelliği (ρ, birim: Ω·m)."
+  },
+  {
+    "terim": "Ohm Yasası",
+    "tanim": "Omik iletkende akımın gerilimle doğru orantılı olması (V = IR)."
+  },
+  {
+    "terim": "İç direnç",
+    "tanim": "Üretecin kendi içindeki direnci; uç gerilimini ε − Ir yapar."
+  },
+  {
+    "terim": "Elektriksel güç",
+    "tanim": "Elektrik enerjisinin dönüşüm hızı (P = VI, birim: W)."
+  },
+  {
+    "terim": "Sigorta",
+    "tanim": "Aşırı akımda devreyi açarak hattı ve cihazları koruyan eleman."
+  },
+  {
+    "terim": "Manyetik alan",
+    "tanim": "Mıknatıs ve akım çevresinde manyetik kuvvetin etkili olduğu bölge (B, birim: T)."
+  },
+  {
+    "terim": "Coulomb kuvveti",
+    "tanim": "Durgun yükler arasındaki elektriksel kuvvet (F = kq₁q₂/r²)."
+  },
+  {
+    "terim": "Elektrik alan",
+    "tanim": "Birim pozitif yüke etkiyen kuvvet (E = F/q, birim: N/C = V/m)."
+  },
+  {
+    "terim": "Potansiyel enerji",
+    "tanim": "Yükün alandaki konumundan dolayı sahip olduğu enerji (birim: J)."
+  },
+  {
+    "terim": "Eşpotansiyel yüzey",
+    "tanim": "Potansiyelin aynı olduğu yüzey; alan çizgilerine diktir."
+  },
+  {
+    "terim": "Sığa",
+    "tanim": "Sığacın birim potansiyel farkında depoladığı yük (C = Q/V, birim: F)."
+  },
+  {
+    "terim": "Dielektrik",
+    "tanim": "Sığacın levhaları arasına konan yalıtkan madde; sığayı ε_r kat artırır."
+  },
+  {
+    "terim": "Zaman sabiti",
+    "tanim": "RC (veya L/R) çarpımı; yükleme/boşalmanın hızını belirler (birim: s)."
+  },
+  {
+    "terim": "Solenoid",
+    "tanim": "Silindirik yüzeye düzgün sarılmış bobin; içinde yaklaşık düzgün alan oluşur."
+  },
+  {
+    "terim": "Lorentz kuvveti",
+    "tanim": "Yüklü parçacığa elektrik ve manyetik alanın birlikte uyguladığı kuvvet (F = q(E + v×B))."
+  },
+  {
+    "terim": "Manyetik akı",
+    "tanim": "Yüzeyden geçen alan çizgisi miktarı (Φ = BA cosθ, birim: Wb)."
+  },
+  {
+    "terim": "Faraday Yasası",
+    "tanim": "İndüksiyon EMK'sının akı değişim hızıyla orantılı olması (ε = −NΔΦ/Δt)."
+  },
+  {
+    "terim": "Lenz Yasası",
+    "tanim": "İndüksiyon akımının, kendisini oluşturan akı değişimine karşı koyması."
+  },
+  {
+    "terim": "Öz-indüksiyon",
+    "tanim": "Bobinden geçen akımın değişmesiyle bobinin kendinde oluşturduğu EMK."
+  },
+  {
+    "terim": "Etkin değer",
+    "tanim": "AC'nin dirençte aynı ısıyı yapan DC eşdeğeri (x_etkin = x_maks/√2)."
+  },
+  {
+    "terim": "Empedans",
+    "tanim": "AC devresinin toplam görünür direnci (Z, birim: Ω)."
+  },
+  {
+    "terim": "Rezonans",
+    "tanim": "X_L = X_C olduğu, empedansın en küçük ve akımın en büyük olduğu durum."
+  },
+  {
+    "terim": "Transformatör",
+    "tanim": "Alternatif gerilimi sarım oranına göre yükselten veya alçaltan düzenek."
+  }
+]

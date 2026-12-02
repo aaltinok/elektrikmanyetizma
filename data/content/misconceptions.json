@@ -1,0 +1,228 @@
+[
+  {
+    "id": "y-01",
+    "kazanimlar": [
+      "10.1.1.1",
+      "10.1.2.1"
+    ],
+    "yanilgi": "Akım, direnç boyunca azalır veya tüketilir.",
+    "dogru": "Seri devrede akım her noktada aynıdır. Dirençte tüketilen şey akım değil, elektriksel enerjidir (ısıya dönüşür).",
+    "ipucu": "Seri devrede akım değerini gösteren şemaya bak: tek bir I değeri vardır."
+  },
+  {
+    "id": "y-02",
+    "kazanimlar": [
+      "10.1.1.1"
+    ],
+    "yanilgi": "Elektronlar ışık hızına yakın hızla akar, bu yüzden lamba hemen yanar.",
+    "dogru": "Elektronların sürüklenme hızı yaklaşık mm/s düzeyindedir. Lamba, alanın tüm telde hızla kurulması sayesinde hemen yanar.",
+    "ipucu": "Elektron akışı animasyonunda elektronların yavaşlığına dikkat et."
+  },
+  {
+    "id": "y-03",
+    "kazanimlar": [
+      "10.1.2.1",
+      "10.1.2.2"
+    ],
+    "yanilgi": "Pil her zaman sabit akım verir.",
+    "dogru": "Pil yaklaşık sabit EMK sağlar; akım devrenin toplam direncine (iç direnç dahil) bağlıdır.",
+    "ipucu": "Dış direnci değiştirip devre akımının değiştiğini gör."
+  },
+  {
+    "id": "y-04",
+    "kazanimlar": [
+      "10.1.2.2"
+    ],
+    "yanilgi": "Paralel koldaki yeni bir direnç eşdeğer direnci artırır.",
+    "dogru": "Paralel kol eklemek akıma yeni bir yol açar; eşdeğer direnç azalır ve en küçük dirençten küçüktür.",
+    "ipucu": "Paralel seçeneğinde kol sayısını artırıp eşdeğer direnci izle."
+  },
+  {
+    "id": "y-05",
+    "kazanimlar": [
+      "10.1.2.3"
+    ],
+    "yanilgi": "Güç ve enerji aynı şeydir.",
+    "dogru": "Güç, enerjinin dönüşüm hızıdır (P = E/t). Elektrik faturası güce değil, kWh cinsinden enerjiye göre hesaplanır.",
+    "ipucu": "Aynı gücü farklı sürelerle çalıştırıp kWh değerine bak."
+  },
+  {
+    "id": "y-06",
+    "kazanimlar": [
+      "10.1.3.1",
+      "10.1.4.1",
+      "11.2.4.1"
+    ],
+    "yanilgi": "Manyetik alan çizgileri kutuplarda başlar ve biter.",
+    "dogru": "Manyetik alan çizgileri kapalı eğrilerdir; mıknatısın içinden de devam eder. Manyetik tek kutup gözlenmemiştir.",
+    "ipucu": "Çubuk mıknatıs şeklinde çizgilerin içeriden devam ettiğini izle."
+  },
+  {
+    "id": "y-07",
+    "kazanimlar": [
+      "11.2.1.2",
+      "11.2.1.1"
+    ],
+    "yanilgi": "Elektrik alan çizgileri yüklü parçacığın yörüngesidir.",
+    "dogru": "Alan çizgisi, o noktadaki kuvvet doğrultusunu gösterir; ilk hızı olan bir parçacık alan çizgisini izlemek zorunda değildir.",
+    "ipucu": "Düzgün alanda yatay hızla giren parçacığın yörüngesini alan çizgileriyle karşılaştır."
+  },
+  {
+    "id": "y-08",
+    "kazanimlar": [
+      "11.2.2.1",
+      "11.2.2.3"
+    ],
+    "yanilgi": "Potansiyel sıfırsa elektrik alan da sıfırdır.",
+    "dogru": "Alan, potansiyelin konumla değişimidir. Zıt yüklerin orta noktasında V = 0 olsa da E ≠ 0'dır.",
+    "ipucu": "Potansiyel profilinde V = 0 olan noktadaki eğime ve alan oklarına bak."
+  },
+  {
+    "id": "y-09",
+    "kazanimlar": [
+      "11.2.3.4",
+      "11.2.3.5"
+    ],
+    "yanilgi": "Sığa, uygulanan gerilimle değişir.",
+    "dogru": "Sığa yalnızca geometri ve yalıtkana bağlıdır (C = ε₀ε_rA/d). Gerilim arttıkça yük artar, sığa değişmez.",
+    "ipucu": "Gerilimi değiştir; C değerinin sabit kaldığını gör."
+  },
+  {
+    "id": "y-10",
+    "kazanimlar": [
+      "11.2.4.3",
+      "11.2.4.5"
+    ],
+    "yanilgi": "Manyetik kuvvet yüklü parçacığı hızlandırır.",
+    "dogru": "Manyetik kuvvet hıza diktir ve iş yapmaz; yalnızca doğrultuyu değiştirir. Hız büyüklüğü sabit kalır.",
+    "ipucu": "Lorentz animasyonunda hız büyüklüğünün sabit kaldığına dikkat et."
+  },
+  {
+    "id": "y-11",
+    "kazanimlar": [
+      "11.2.4.6",
+      "11.2.4.8"
+    ],
+    "yanilgi": "Akı büyükse EMK da büyüktür.",
+    "dogru": "İndüksiyon EMK'sı akının kendisine değil, değişim hızına (dΦ/dt) bağlıdır. Akı maksimumken EMK sıfır olabilir.",
+    "ipucu": "Φ(t) zirvesinde ε(t) değerinin sıfırdan geçtiğine bak."
+  },
+  {
+    "id": "y-12",
+    "kazanimlar": [
+      "11.2.4.7"
+    ],
+    "yanilgi": "İndüksiyon alanı her zaman dış alana zıt yöndedir.",
+    "dogru": "İndüksiyon alanı, akı DEĞİŞİMİNE karşı koyar: akı artıyorsa zıt, azalıyorsa aynı yönde alan üretir.",
+    "ipucu": "Lenz aracında 'azalıyor' seçeneğini dene."
+  },
+  {
+    "id": "y-13",
+    "kazanimlar": [
+      "11.2.5.1",
+      "11.2.5.2"
+    ],
+    "yanilgi": "AC'nin ortalaması sıfır olduğundan ısıtma etkisi yoktur.",
+    "dogru": "Isıtma P = i²R ile ilgilidir ve i² her zaman pozitiftir. Bu yüzden etkin değer sıfır değildir.",
+    "ipucu": "AC–DC grafiğinde eşdeğer DC düzeyini izle."
+  },
+  {
+    "id": "y-14",
+    "kazanimlar": [
+      "11.2.6.1"
+    ],
+    "yanilgi": "Transformatör gerilimi yükselttiği için enerji kazandırır.",
+    "dogru": "İdeal transformatörde güç korunur: gerilim 10 kat artarsa akım 10 kat azalır. Gerçekte verim < %100'dür.",
+    "ipucu": "Giriş ve çıkış güçlerini karşılaştır."
+  },
+  {
+    "id": "y-15",
+    "kazanimlar": [
+      "11.2.5.4"
+    ],
+    "yanilgi": "LC devresinde sığaç boşalınca enerji yok olur.",
+    "dogru": "Enerji yok olmaz: sığaçtaki elektrik enerjisi bobinin manyetik alanına dönüşür ve geri döner; direnç yoksa toplamı sabittir.",
+    "ipucu": "LC animasyonunda toplam enerji çizgisine bak."
+  },
+  {
+    "id": "y-16",
+    "kazanimlar": [
+      "11.2.4.4"
+    ],
+    "yanilgi": "Motor halkası zaten aynı yönde döner, komütatör gereksizdir.",
+    "dogru": "Sabit yönlü akımda tork yarım turda yön değiştirir. Komütatör akımı çevirerek torku tek yönde tutar.",
+    "ipucu": "Tork grafiğinde komütatörlü ve komütatörsüz eğrileri karşılaştır."
+  },
+  {
+    "id": "y-17",
+    "kazanimlar": [
+      "11.2.4.5"
+    ],
+    "yanilgi": "Siklotronda hızlanan parçacık her turu daha kısa sürede atar.",
+    "dogru": "Hız arttıkça yarıçap da artar; periyot T = 2πm/(qB) hızdan bağımsızdır.",
+    "ipucu": "Her yarım çemberin aynı kare sayısında çizildiğini say."
+  },
+  {
+    "id": "y-18",
+    "kazanimlar": [
+      "11.2.4.9"
+    ],
+    "yanilgi": "Bobin akımı engeller; bobinli devrede akım hiç artmaz.",
+    "dogru": "Bobin akımın DEĞİŞİMİNE karşı koyar; kararlı durumda akım yalnızca V/R'dir ve bobin etkisizdir.",
+    "ipucu": "Bobinli ampulün sonunda diğeriyle eşit parladığını gör."
+  },
+  {
+    "id": "y-19",
+    "kazanimlar": [
+      "10.1.4.2"
+    ],
+    "yanilgi": "Pusula iğnesi telde akım açılınca anında yeni konumunda durur.",
+    "dogru": "İğnenin eylemsizliği vardır; denge konumu etrafında sönümlü salınır.",
+    "ipucu": "Sönüm oranını azaltıp salınımı uzat."
+  },
+  {
+    "id": "y-20",
+    "kazanimlar": [
+      "10.1.2.4"
+    ],
+    "yanilgi": "Anma akımının biraz üstündeki akımda sigorta hemen atar.",
+    "dogru": "Tel ısınmak için süre ister; akım anma değerine yakınsa çok uzun, büyükse çok kısa sürede erir.",
+    "ipucu": "Erime süresi–akım ilişkisini izle."
+  },
+  {
+    "id": "y-21",
+    "kazanimlar": [
+      "11.2.4.3"
+    ],
+    "yanilgi": "Hall gerilimi yalnızca akımın büyüklüğüne bağlıdır.",
+    "dogru": "V_H = IB/(nqt): B, taşıyıcı yoğunluğu, kalınlık ve taşıyıcı işaretine de bağlıdır.",
+    "ipucu": "B'yi ve kalınlığı değiştir."
+  },
+  {
+    "id": "y-22",
+    "kazanimlar": [
+      "11.2.3.5"
+    ],
+    "yanilgi": "Dielektrik sokulunca sığacın gerilimi hep aynı kalır.",
+    "dogru": "Pil bağlıysa V sabit, yük artar; pil çıkarılmışsa Q sabit, gerilim azalır.",
+    "ipucu": "Pil seçeneğini değiştirip çubukları karşılaştır."
+  },
+  {
+    "id": "y-23",
+    "kazanimlar": [
+      "10.1.2.2"
+    ],
+    "yanilgi": "Pilin uç gerilimi her zaman EMK'ya eşittir.",
+    "dogru": "İç direnç nedeniyle yük akımı arttıkça uç gerilimi ε − I·r kadar düşer.",
+    "ipucu": "Yük direncini küçült ve V–I doğrusunu izle."
+  },
+  {
+    "id": "y-24",
+    "kazanimlar": [
+      "10.1.3.1"
+    ],
+    "yanilgi": "Aynı kutuplar yan yana gelince alan çizgileri birleşir.",
+    "dogru": "Aynı kutuplar birbirini iter; alan çizgileri uzaklaşır ve orta noktada alan sıfırlanır.",
+    "ipucu": "Demir tozunda 'iter' seçeneğini dene."
+  }
+]

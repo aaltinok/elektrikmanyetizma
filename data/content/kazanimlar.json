@@ -1,0 +1,290 @@
+[
+  {
+    "kod": "10.1.1.1",
+    "sinif": 10,
+    "baslik": "Elektrik akımı, direnç, potansiyel fark",
+    "modul": "physics/circuits/current_resistance.py",
+    "sayfa_id": "akim_direnc",
+    "sayfa": "app/pages/02_10sinif_akim_direnc.py"
+  },
+  {
+    "kod": "10.1.1.2",
+    "sinif": 10,
+    "baslik": "Katı iletkenin direnci",
+    "modul": "physics/circuits/current_resistance.py",
+    "sayfa_id": "akim_direnc",
+    "sayfa": "app/pages/02_10sinif_akim_direnc.py"
+  },
+  {
+    "kod": "10.1.2.1",
+    "sinif": 10,
+    "baslik": "Ohm Yasası",
+    "modul": "physics/circuits/ohm.py",
+    "sayfa_id": "ohm_devreler",
+    "sayfa": "app/pages/03_10sinif_ohm_devreler.py"
+  },
+  {
+    "kod": "10.1.2.2",
+    "sinif": 10,
+    "baslik": "Üreteçlerin seri/paralel bağlanması",
+    "modul": "physics/circuits/series_parallel.py",
+    "sayfa_id": "ohm_devreler",
+    "sayfa": "app/pages/03_10sinif_ohm_devreler.py"
+  },
+  {
+    "kod": "10.1.2.3",
+    "sinif": 10,
+    "baslik": "Elektriksel enerji ve güç",
+    "modul": "physics/circuits/power_energy.py",
+    "sayfa_id": "guc_guvenlik",
+    "sayfa": "app/pages/04_10sinif_guc_guvenlik.py"
+  },
+  {
+    "kod": "10.1.2.4",
+    "sinif": 10,
+    "baslik": "Elektrik güvenliği",
+    "modul": "physics/circuits/safety.py",
+    "sayfa_id": "guc_guvenlik",
+    "sayfa": "app/pages/04_10sinif_guc_guvenlik.py"
+  },
+  {
+    "kod": "10.1.3.1",
+    "sinif": 10,
+    "baslik": "Mıknatısların manyetik alanı",
+    "modul": "physics/magnetism_10/magnets.py",
+    "sayfa_id": "manyetizma",
+    "sayfa": "app/pages/05_10sinif_manyetizma.py"
+  },
+  {
+    "kod": "10.1.4.1",
+    "sinif": 10,
+    "baslik": "Akım geçen telin manyetik alanı",
+    "modul": "physics/magnetism_10/wire_field.py",
+    "sayfa_id": "manyetizma",
+    "sayfa": "app/pages/05_10sinif_manyetizma.py"
+  },
+  {
+    "kod": "10.1.4.2",
+    "sinif": 10,
+    "baslik": "Dünya'nın manyetik alanı",
+    "modul": "physics/magnetism_10/earth_field.py",
+    "sayfa_id": "manyetizma",
+    "sayfa": "app/pages/05_10sinif_manyetizma.py"
+  },
+  {
+    "kod": "11.2.1.1",
+    "sinif": 11,
+    "baslik": "Elektriksel kuvvet değişkenleri",
+    "modul": "physics/fields/electric_force.py",
+    "sayfa_id": "elektrik_kuvvet",
+    "sayfa": "app/pages/06_11sinif_elektrik_kuvvet.py"
+  },
+  {
+    "kod": "11.2.1.2",
+    "sinif": 11,
+    "baslik": "Elektrik alanı hesaplamaları",
+    "modul": "physics/fields/electric_field.py",
+    "sayfa_id": "elektrik_kuvvet",
+    "sayfa": "app/pages/06_11sinif_elektrik_kuvvet.py"
+  },
+  {
+    "kod": "11.2.2.1",
+    "sinif": 11,
+    "baslik": "Potansiyel enerji, potansiyel, iş",
+    "modul": "physics/fields/potential.py",
+    "sayfa_id": "potansiyel",
+    "sayfa": "app/pages/07_11sinif_potansiyel.py"
+  },
+  {
+    "kod": "11.2.2.2",
+    "sinif": 11,
+    "baslik": "Düzgün alanda potansiyel farkı",
+    "modul": "physics/fields/uniform_field.py",
+    "sayfa_id": "potansiyel",
+    "sayfa": "app/pages/07_11sinif_potansiyel.py"
+  },
+  {
+    "kod": "11.2.2.3",
+    "sinif": 11,
+    "baslik": "Noktasal yük potansiyeli",
+    "modul": "physics/fields/potential.py",
+    "sayfa_id": "potansiyel",
+    "sayfa": "app/pages/07_11sinif_potansiyel.py"
+  },
+  {
+    "kod": "11.2.3.1",
+    "sinif": 11,
+    "baslik": "Paralel levhalar elektrik alanı",
+    "modul": "physics/fields/uniform_field.py",
+    "sayfa_id": "duzgun_alan_siga",
+    "sayfa": "app/pages/08_11sinif_duzgun_alan_siga.py"
+  },
+  {
+    "kod": "11.2.3.2",
+    "sinif": 11,
+    "baslik": "Düzgün alan değişkenleri",
+    "modul": "physics/fields/uniform_field.py",
+    "sayfa_id": "duzgun_alan_siga",
+    "sayfa": "app/pages/08_11sinif_duzgun_alan_siga.py"
+  },
+  {
+    "kod": "11.2.3.3",
+    "sinif": 11,
+    "baslik": "Yüklü parçacık davranışı",
+    "modul": "physics/fields/charged_particles.py, physics/fields/crt.py",
+    "sayfa_id": "duzgun_alan_siga",
+    "sayfa": "app/pages/08_11sinif_duzgun_alan_siga.py"
+  },
+  {
+    "kod": "11.2.3.4",
+    "sinif": 11,
+    "baslik": "Sığa kavramı",
+    "modul": "physics/fields/capacitance.py",
+    "sayfa_id": "duzgun_alan_siga",
+    "sayfa": "app/pages/08_11sinif_duzgun_alan_siga.py"
+  },
+  {
+    "kod": "11.2.3.5",
+    "sinif": 11,
+    "baslik": "Sığa değişkenleri",
+    "modul": "physics/fields/capacitance.py",
+    "sayfa_id": "duzgun_alan_siga",
+    "sayfa": "app/pages/08_11sinif_duzgun_alan_siga.py"
+  },
+  {
+    "kod": "11.2.3.6",
+    "sinif": 11,
+    "baslik": "Sığaç işlevi",
+    "modul": "physics/fields/capacitor.py",
+    "sayfa_id": "duzgun_alan_siga",
+    "sayfa": "app/pages/08_11sinif_duzgun_alan_siga.py"
+  },
+  {
+    "kod": "11.2.4.1",
+    "sinif": 11,
+    "baslik": "Manyetik alan kaynakları değişkenleri",
+    "modul": "physics/magnetism_11/wire_loop_solenoid.py",
+    "sayfa_id": "manyetik_alan",
+    "sayfa": "app/pages/09_11sinif_manyetik_alan.py"
+  },
+  {
+    "kod": "11.2.4.2",
+    "sinif": 11,
+    "baslik": "Manyetik alan hesaplamaları",
+    "modul": "physics/magnetism_11/wire_loop_solenoid.py",
+    "sayfa_id": "manyetik_alan",
+    "sayfa": "app/pages/09_11sinif_manyetik_alan.py"
+  },
+  {
+    "kod": "11.2.4.3",
+    "sinif": 11,
+    "baslik": "Manyetik kuvvet",
+    "modul": "physics/magnetism_11/magnetic_force.py, physics/magnetism_11/hall.py",
+    "sayfa_id": "manyetik_kuvvet",
+    "sayfa": "app/pages/10_11sinif_manyetik_kuvvet.py"
+  },
+  {
+    "kod": "11.2.4.4",
+    "sinif": 11,
+    "baslik": "Döndürme etkisi (tork)",
+    "modul": "physics/magnetism_11/torque.py, physics/magnetism_11/motor.py",
+    "sayfa_id": "manyetik_kuvvet",
+    "sayfa": "app/pages/10_11sinif_manyetik_kuvvet.py"
+  },
+  {
+    "kod": "11.2.4.5",
+    "sinif": 11,
+    "baslik": "Manyetik alanda parçacık hareketi",
+    "modul": "physics/magnetism_11/lorentz.py, physics/magnetism_11/cyclotron.py",
+    "sayfa_id": "lorentz",
+    "sayfa": "app/pages/11_11sinif_lorentz.py"
+  },
+  {
+    "kod": "11.2.4.6",
+    "sinif": 11,
+    "baslik": "Manyetik akı",
+    "modul": "physics/magnetism_11/magnetic_flux.py",
+    "sayfa_id": "faraday_lenz",
+    "sayfa": "app/pages/12_11sinif_faraday_lenz.py"
+  },
+  {
+    "kod": "11.2.4.7",
+    "sinif": 11,
+    "baslik": "İndüksiyon akımı sebepleri",
+    "modul": "physics/induction/faraday.py, physics/induction/lenz.py, physics/induction/eddy.py",
+    "sayfa_id": "faraday_lenz",
+    "sayfa": "app/pages/12_11sinif_faraday_lenz.py"
+  },
+  {
+    "kod": "11.2.4.8",
+    "sinif": 11,
+    "baslik": "Manyetik akı ve indüksiyon hesabı",
+    "modul": "physics/induction/faraday.py, physics/induction/mutual_induction.py",
+    "sayfa_id": "faraday_lenz",
+    "sayfa": "app/pages/12_11sinif_faraday_lenz.py"
+  },
+  {
+    "kod": "11.2.4.9",
+    "sinif": 11,
+    "baslik": "Öz-indüksiyon",
+    "modul": "physics/induction/self_induction.py, physics/induction/mutual_induction.py",
+    "sayfa_id": "faraday_lenz",
+    "sayfa": "app/pages/12_11sinif_faraday_lenz.py"
+  },
+  {
+    "kod": "11.2.4.10",
+    "sinif": 11,
+    "baslik": "Elektrik + manyetik alanda parçacık",
+    "modul": "physics/magnetism_11/lorentz.py",
+    "sayfa_id": "lorentz",
+    "sayfa": "app/pages/11_11sinif_lorentz.py"
+  },
+  {
+    "kod": "11.2.4.11",
+    "sinif": 11,
+    "baslik": "Elektromotor kuvvet",
+    "modul": "physics/induction/emf.py",
+    "sayfa_id": "faraday_lenz",
+    "sayfa": "app/pages/12_11sinif_faraday_lenz.py"
+  },
+  {
+    "kod": "11.2.5.1",
+    "sinif": 11,
+    "baslik": "Alternatif akım",
+    "modul": "physics/ac/ac_basics.py",
+    "sayfa_id": "ac_transformer",
+    "sayfa": "app/pages/13_11sinif_ac_transformer.py"
+  },
+  {
+    "kod": "11.2.5.2",
+    "sinif": 11,
+    "baslik": "AC-DC karşılaştırma",
+    "modul": "physics/ac/ac_basics.py",
+    "sayfa_id": "ac_transformer",
+    "sayfa": "app/pages/13_11sinif_ac_transformer.py"
+  },
+  {
+    "kod": "11.2.5.3",
+    "sinif": 11,
+    "baslik": "AC'de direnç, bobin, sığaç",
+    "modul": "physics/ac/rlc_ac.py",
+    "sayfa_id": "ac_transformer",
+    "sayfa": "app/pages/13_11sinif_ac_transformer.py"
+  },
+  {
+    "kod": "11.2.5.4",
+    "sinif": 11,
+    "baslik": "İndüktans, kapasitans, rezonans, empedans",
+    "modul": "physics/ac/rlc_ac.py, physics/ac/lc_circuit.py",
+    "sayfa_id": "ac_transformer",
+    "sayfa": "app/pages/13_11sinif_ac_transformer.py"
+  },
+  {
+    "kod": "11.2.6.1",
+    "sinif": 11,
+    "baslik": "Transformatör",
+    "modul": "physics/ac/transformer.py",
+    "sayfa_id": "ac_transformer",
+    "sayfa": "app/pages/13_11sinif_ac_transformer.py"
+  }
+]

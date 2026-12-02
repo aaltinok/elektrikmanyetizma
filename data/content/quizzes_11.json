@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "q11-01",
+    "kazanim": "11.2.1.1",
+    "soru": "İki noktasal yük arası uzaklık yarıya inerse aralarındaki Coulomb kuvveti nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "2 katına çıkar",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 2,
+    "aciklama": "F ∝ 1/r²: uzaklık yarıya inince kuvvet 4 katına çıkar."
+  },
+  {
+    "id": "q11-33",
+    "kazanim": "11.2.1.1",
+    "soru": "Aralarında belirli uzaklık bulunan iki noktasal yükten biri 2 katına çıkarılırsa aralarındaki kuvvet nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "F = kq₁q₂/r² yüklerin çarpımıyla doğru orantılıdır."
+  },
+  {
+    "id": "q11-34",
+    "kazanim": "11.2.1.1",
+    "soru": "q₁ = 2 µC ve q₂ = 3 µC yükleri 3 m arayla duruyor. Aralarındaki kuvvet kaç mN'dur? (k = 9·10⁹ N·m²/C²)",
+    "secenekler": [
+      "6",
+      "2",
+      "18",
+      "54"
+    ],
+    "dogru": 0,
+    "aciklama": "F = 9·10⁹ · 2·10⁻⁶ · 3·10⁻⁶ / 9 = 6·10⁻³ N = 6 mN."
+  },
+  {
+    "id": "q11-02",
+    "kazanim": "11.2.1.2",
+    "soru": "Pozitif noktasal yükün oluşturduğu elektrik alan hangi yöndedir?",
+    "secenekler": [
+      "Yüke doğru",
+      "Yükten uzağa",
+      "Yüke teğet",
+      "Alan yoktur"
+    ],
+    "dogru": 1,
+    "aciklama": "Alan yönü, pozitif deneme yüküne etkiyen kuvvet yönüdür: yükten uzağa."
+  },
+  {
+    "id": "q11-03",
+    "kazanim": "11.2.1.2",
+    "soru": "Noktasal yükten 2 m uzaklıkta E = 100 N/C ise 4 m uzaklıkta E kaç N/C'dir?",
+    "secenekler": [
+      "200",
+      "50",
+      "25",
+      "12,5"
+    ],
+    "dogru": 2,
+    "aciklama": "E ∝ 1/r²: uzaklık 2 katına çıkınca E dörtte birine iner."
+  },
+  {
+    "id": "q11-35",
+    "kazanim": "11.2.1.2",
+    "soru": "Elektrik alanı 500 N/C olan noktaya 2 µC'luk yük konursa yüke etkiyen kuvvet kaç mN olur?",
+    "secenekler": [
+      "4",
+      "1000",
+      "0,25",
+      "1"
+    ],
+    "dogru": 3,
+    "aciklama": "F = qE = 2·10⁻⁶ · 500 = 10⁻³ N = 1 mN."
+  },
+  {
+    "id": "q11-04",
+    "kazanim": "11.2.2.1",
+    "soru": "2 μC'luk yük 50 V'luk potansiyel farkında taşınırsa enerji değişimi kaç μJ'dür?",
+    "secenekler": [
+      "25",
+      "100",
+      "50",
+      "200"
+    ],
+    "dogru": 1,
+    "aciklama": "ΔU = q·ΔV = 2 μC · 50 V = 100 μJ."
+  },
+  {
+    "id": "q11-36",
+    "kazanim": "11.2.2.1",
+    "soru": "Potansiyel enerjisi 8 J olan 2 C'luk yükün bulunduğu noktadaki potansiyel kaç V'tur?",
+    "secenekler": [
+      "10",
+      "16",
+      "4",
+      "0,25"
+    ],
+    "dogru": 2,
+    "aciklama": "V = U/q = 8/2 = 4 V."
+  },
+  {
+    "id": "q11-37",
+    "kazanim": "11.2.2.1",
+    "soru": "Pozitif bir yük, yüksek potansiyelli noktadan alçak potansiyelli noktaya serbest bırakılırsa ne olur?",
+    "secenekler": [
+      "Alana dik doğrultuda hareket eder",
+      "Hızlanır; potansiyel enerjisi azalır",
+      "Potansiyel enerjisi artar",
+      "Yerinde kalır"
+    ],
+    "dogru": 1,
+    "aciklama": "Pozitif yük kendiliğinden potansiyelin azaldığı yöne gider; alan iş yapar, potansiyel enerji kinetik enerjiye dönüşür."
+  },
+  {
+    "id": "q11-05",
+    "kazanim": "11.2.2.2",
+    "soru": "Düzgün alanda aralarında 0,02 m bulunan iki nokta arası potansiyel farkı 100 V ise alan şiddeti kaç V/m'dir?",
+    "secenekler": [
+      "2",
+      "5000",
+      "0,0002",
+      "50"
+    ],
+    "dogru": 1,
+    "aciklama": "E = V/d = 100/0,02 = 5000 V/m."
+  },
+  {
+    "id": "q11-38",
+    "kazanim": "11.2.2.2",
+    "soru": "Düzgün alanın şiddeti 200 V/m ise alan yönünde 5 cm uzaktaki iki nokta arasındaki potansiyel farkı kaç V'tur?",
+    "secenekler": [
+      "10",
+      "40",
+      "4000",
+      "0,25"
+    ],
+    "dogru": 0,
+    "aciklama": "V = E·d = 200 · 0,05 = 10 V."
+  },
+  {
+    "id": "q11-39",
+    "kazanim": "11.2.2.2",
+    "soru": "Düzgün elektrik alanda alan yönünde ilerledikçe potansiyel nasıl değişir?",
+    "secenekler": [
+      "Uzaklığın karesiyle azalır",
+      "Doğrusal olarak azalır",
+      "Değişmez",
+      "Doğrusal olarak artar"
+    ],
+    "dogru": 1,
+    "aciklama": "V = V₀ − E·x; potansiyel alan yönünde doğrusal azalır."
+  },
+  {
+    "id": "q11-06",
+    "kazanim": "11.2.2.3",
+    "soru": "Noktasal yükün potansiyeli uzaklıkla nasıl değişir?",
+    "secenekler": [
+      "1/r ile",
+      "1/r² ile",
+      "r ile",
+      "Değişmez"
+    ],
+    "dogru": 0,
+    "aciklama": "V = kq/r."
+  },
+  {
+    "id": "q11-40",
+    "kazanim": "11.2.2.3",
+    "soru": "Q = 4 µC'luk noktasal yükten 3 m uzaktaki noktanın potansiyeli kaç kV'tur? (k = 9·10⁹)",
+    "secenekler": [
+      "12",
+      "36",
+      "108",
+      "4"
+    ],
+    "dogru": 0,
+    "aciklama": "V = kQ/r = 9·10⁹ · 4·10⁻⁶ / 3 = 12000 V = 12 kV."
+  },
+  {
+    "id": "q11-41",
+    "kazanim": "11.2.2.3",
+    "soru": "Eşit büyüklükte, zıt işaretli iki yükü birleştiren doğrunun tam orta noktasında potansiyel kaçtır?",
+    "secenekler": [
+      "Sonsuz",
+      "Maksimum",
+      "Sıfır",
+      "Bir yükün potansiyelinin 2 katı"
+    ],
+    "dogru": 2,
+    "aciklama": "Potansiyel skalerdir; iki katkı eşit büyüklükte ve zıt işaretli olduğundan toplam sıfırdır."
+  },
+  {
+    "id": "q11-07",
+    "kazanim": "11.2.3.1",
+    "soru": "Paralel yüklü levhaların arasında (kenarlardan uzakta) elektrik alan nasıldır?",
+    "secenekler": [
+      "Düzgündür",
+      "Levhaya yaklaştıkça artar",
+      "Ortada sıfırdır",
+      "Rastgeledir"
+    ],
+    "dogru": 0,
+    "aciklama": "Levhalar arasında alan büyüklük ve yön bakımından sabittir."
+  },
+  {
+    "id": "q11-42",
+    "kazanim": "11.2.3.1",
+    "soru": "Paralel yüklü levhaların arasında (kenarlar hariç) elektrik alan çizgileri nasıldır?",
+    "secenekler": [
+      "Çember biçiminde",
+      "Merkezden dışarı ışınsal",
+      "Levhalara paralel",
+      "Levhalara dik, paralel ve eşit aralıklı"
+    ],
+    "dogru": 3,
+    "aciklama": "Levhalar arasında alan düzgündür: çizgiler paralel ve eşit aralıklıdır."
+  },
+  {
+    "id": "q11-43",
+    "kazanim": "11.2.3.1",
+    "soru": "Paralel levhalar arasındaki alanın yönü nasıldır?",
+    "secenekler": [
+      "Pozitif levhadan negatif levhaya",
+      "Alanın belirli bir yönü yoktur",
+      "Negatif levhadan pozitif levhaya",
+      "Levhalara paralel"
+    ],
+    "dogru": 0,
+    "aciklama": "Alan çizgileri pozitif yükten çıkar, negatif yüke girer."
+  },
+  {
+    "id": "q11-32",
+    "kazanim": "11.2.3.2",
+    "soru": "Paralel levhalar arasındaki gerilim sabit tutulup levhalar arası uzaklık 2 katına çıkarılırsa düzgün alanın şiddeti nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "2 katına çıkar",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 0,
+    "aciklama": "E = V/d bağıntısında V sabitken d iki katına çıkarsa E yarıya iner."
+  },
+  {
+    "id": "q11-44",
+    "kazanim": "11.2.3.2",
+    "soru": "Levha aralığı sabitken levhalar arasındaki gerilim 2 katına çıkarılırsa alan şiddeti nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Değişmez",
+      "4 katına çıkar",
+      "Yarıya iner"
+    ],
+    "dogru": 0,
+    "aciklama": "E = V/d; d sabit olduğundan E gerilimle orantılıdır."
+  },
+  {
+    "id": "q11-45",
+    "kazanim": "11.2.3.2",
+    "soru": "Aralarındaki uzaklık 4 cm olan levhalar arasında E = 1000 V/m ise levhalar arası gerilim kaç V'tur?",
+    "secenekler": [
+      "4000",
+      "250",
+      "0,04",
+      "40"
+    ],
+    "dogru": 3,
+    "aciklama": "V = E·d = 1000 · 0,04 = 40 V."
+  },
+  {
+    "id": "q11-08",
+    "kazanim": "11.2.3.3",
+    "soru": "Düzgün elektrik alana alana dik hızla giren yüklü parçacığın yörüngesi nasıldır?",
+    "secenekler": [
+      "Doğru",
+      "Çember",
+      "Parabol",
+      "Sarmal"
+    ],
+    "dogru": 2,
+    "aciklama": "Alan yönünde sabit ivme, dik yönde sabit hız: x = v₀t, y = ½at² ⇒ parabol."
+  },
+  {
+    "id": "q11-46",
+    "kazanim": "11.2.3.3",
+    "soru": "Düzgün E alanında serbest bırakılan, q yüklü ve m kütleli parçacığın ivmesi nedir?",
+    "secenekler": [
+      "mE/q",
+      "qEm",
+      "E/(qm)",
+      "qE/m"
+    ],
+    "dogru": 3,
+    "aciklama": "F = qE ve F = ma olduğundan a = qE/m."
+  },
+  {
+    "id": "q11-47",
+    "kazanim": "11.2.3.3",
+    "soru": "Alana dik v₀ hızıyla giren parçacığın ℓ uzunluğundaki levhalar arasında geçirdiği süre nedir?",
+    "secenekler": [
+      "t = v₀/ℓ",
+      "t = ℓ·v₀",
+      "t = ℓ/v₀",
+      "t = ℓ/(2v₀)"
+    ],
+    "dogru": 2,
+    "aciklama": "Alana dik doğrultuda kuvvet yoktur; bu doğrultudaki hız sabittir, t = ℓ/v₀."
+  },
+  {
+    "id": "q11-09",
+    "kazanim": "11.2.3.4",
+    "soru": "Paralel levhalı sığaçta sığa aşağıdakilerden hangisine bağlı değildir?",
+    "secenekler": [
+      "Levha alanı",
+      "Levhalar arası uzaklık",
+      "Yalıtkan maddenin cinsi",
+      "Uygulanan gerilim"
+    ],
+    "dogru": 3,
+    "aciklama": "C = ε₀ε_rA/d; sığa Q ve V'den bağımsızdır."
+  },
+  {
+    "id": "q11-48",
+    "kazanim": "11.2.3.4",
+    "soru": "Bir sığacın yükü 6 µC, uçları arasındaki gerilim 3 V ise sığası kaç µF'tır?",
+    "secenekler": [
+      "0,5",
+      "18",
+      "9",
+      "2"
+    ],
+    "dogru": 3,
+    "aciklama": "C = Q/V = 6/3 = 2 µF."
+  },
+  {
+    "id": "q11-49",
+    "kazanim": "11.2.3.4",
+    "soru": "Yüklü bir sığaç enerjisini nerede depolar?",
+    "secenekler": [
+      "Yalıtkanın kimyasal bağlarında",
+      "Levhalar arasındaki elektrik alanında",
+      "Levhaların ısınmasında",
+      "Levhalar arasındaki manyetik alanda"
+    ],
+    "dogru": 1,
+    "aciklama": "Depolanan enerji U = ½CV² levhalar arasındaki elektrik alanda bulunur."
+  },
+  {
+    "id": "q11-10",
+    "kazanim": "11.2.3.5",
+    "soru": "Levhalar arası uzaklık yarıya indirilirse sığa nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "2 katına çıkar",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "C ∝ 1/d."
+  },
+  {
+    "id": "q11-50",
+    "kazanim": "11.2.3.5",
+    "soru": "Paralel levhalı sığaçta levha alanı 3 katına çıkarılırsa sığa nasıl değişir?",
+    "secenekler": [
+      "Değişmez",
+      "9 katına çıkar",
+      "1/3'üne iner",
+      "3 katına çıkar"
+    ],
+    "dogru": 3,
+    "aciklama": "C = ε₀ε_rA/d; alanla doğru orantılıdır."
+  },
+  {
+    "id": "q11-51",
+    "kazanim": "11.2.3.5",
+    "soru": "Levhalar arasına ε_r = 4 olan bir yalıtkan yerleştirilirse sığa nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Dörtte birine iner",
+      "Değişmez",
+      "4 katına çıkar"
+    ],
+    "dogru": 3,
+    "aciklama": "C, ε_r ile doğru orantılıdır."
+  },
+  {
+    "id": "q11-11",
+    "kazanim": "11.2.3.6",
+    "soru": "RC devresinde zaman sabiti τ = RC'dir. R iki katına çıkarılırsa sığacın dolma süresi nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "τ ∝ R; süre iki katına çıkar."
+  },
+  {
+    "id": "q11-52",
+    "kazanim": "11.2.3.6",
+    "soru": "10 µF'lık sığaç 100 V'a yüklenirse depolanan enerji kaç mJ olur?",
+    "secenekler": [
+      "500",
+      "0,5",
+      "5",
+      "50"
+    ],
+    "dogru": 3,
+    "aciklama": "U = ½CV² = ½ · 10·10⁻⁶ · 100² = 0,05 J = 50 mJ."
+  },
+  {
+    "id": "q11-53",
+    "kazanim": "11.2.3.6",
+    "soru": "RC devresinde sığaç dolarken devre akımı zamanla nasıl değişir?",
+    "secenekler": [
+      "Üstel olarak azalır",
+      "Sabit kalır",
+      "Doğrusal artar",
+      "Üstel olarak artar"
+    ],
+    "dogru": 0,
+    "aciklama": "I(t) = (V₀/R)e^{−t/RC}: başlangıçta en büyük, sığaç dolunca sıfıra yaklaşır."
+  },
+  {
+    "id": "q11-12",
+    "kazanim": "11.2.4.1",
+    "soru": "Uzun bir solenoidin içindeki manyetik alan için hangi bağıntı geçerlidir?",
+    "secenekler": [
+      "B = μ₀nI",
+      "B = μ₀I/(2πr)",
+      "B = μ₀I/(2R)",
+      "B = kq/r²"
+    ],
+    "dogru": 0,
+    "aciklama": "Solenoid içinde B = μ₀nI (n: birim uzunluktaki sarım sayısı)."
+  },
+  {
+    "id": "q11-54",
+    "kazanim": "11.2.4.1",
+    "soru": "Solenoidden geçen akım 2 katına çıkarılırsa iç alan nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "4 katına çıkar",
+      "2 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 2,
+    "aciklama": "B = μ₀nI akımla doğru orantılıdır."
+  },
+  {
+    "id": "q11-55",
+    "kazanim": "11.2.4.1",
+    "soru": "Uzun düz telin manyetik alan şiddeti telden uzaklıkla nasıl değişir?",
+    "secenekler": [
+      "Uzaklığın karesiyle ters orantılıdır",
+      "Uzaklıktan bağımsızdır",
+      "Uzaklıkla ters orantılıdır",
+      "Uzaklıkla doğru orantılıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "B = μ₀I/(2πr) ∝ 1/r."
+  },
+  {
+    "id": "q11-13",
+    "kazanim": "11.2.4.2",
+    "soru": "10 A akım taşıyan uzun düz telden 5 cm uzaktaki manyetik alan kaç T'dır?",
+    "secenekler": [
+      "4×10⁻⁵",
+      "4×10⁻⁴",
+      "2×10⁻⁵",
+      "2×10⁻³"
+    ],
+    "dogru": 0,
+    "aciklama": "B = μ₀I/(2πr) = 2×10⁻⁷·10/0,05 = 4×10⁻⁵ T."
+  },
+  {
+    "id": "q11-14",
+    "kazanim": "11.2.4.2",
+    "soru": "Dairesel halkanın yarıçapı 2 katına çıkarılırsa (akım aynı) merkezdeki alan nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Yarıya iner",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "B = μ₀I/(2R) ∝ 1/R."
+  },
+  {
+    "id": "q11-56",
+    "kazanim": "11.2.4.2",
+    "soru": "N = 100 sarımlı, yarıçapı 5 cm olan halkadan 1 A geçiyor. Merkezdeki alan yaklaşık kaç mT'dır? (μ₀ = 4π·10⁻⁷)",
+    "secenekler": [
+      "≈ 0,126",
+      "≈ 6,28",
+      "≈ 12,6",
+      "≈ 1,26"
+    ],
+    "dogru": 3,
+    "aciklama": "B = μ₀NI/(2R) = 4π·10⁻⁷ · 100 · 1 / 0,1 ≈ 1,26·10⁻³ T."
+  },
+  {
+    "id": "q11-15",
+    "kazanim": "11.2.4.3",
+    "soru": "B = 0,5 T'lık alana dik yerleştirilmiş 0,4 m'lik telden 2 A geçiyor. Telin üzerindeki kuvvet kaç N'dur?",
+    "secenekler": [
+      "0,2",
+      "0,4",
+      "0,8",
+      "4"
+    ],
+    "dogru": 1,
+    "aciklama": "F = BIℓ = 0,5·2·0,4 = 0,4 N."
+  },
+  {
+    "id": "q11-16",
+    "kazanim": "11.2.4.3",
+    "soru": "Manyetik kuvvet, hareketli yüklü parçacığın hız büyüklüğünü nasıl etkiler?",
+    "secenekler": [
+      "Artırır",
+      "Azaltır",
+      "Değiştirmez; hıza dik olduğundan iş yapmaz",
+      "Yalnızca durgun yükte değiştirir"
+    ],
+    "dogru": 2,
+    "aciklama": "F ⟂ v olduğu için kuvvet yalnızca yönü değiştirir."
+  },
+  {
+    "id": "q11-57",
+    "kazanim": "11.2.4.3",
+    "soru": "Zıt yönlü akım taşıyan iki paralel tel birbirine nasıl etki eder?",
+    "secenekler": [
+      "Etkileşmezler",
+      "Önce çeker sonra iter",
+      "Birbirini çeker",
+      "Birbirini iter"
+    ],
+    "dogru": 3,
+    "aciklama": "Aynı yönlü akımlar çeker, zıt yönlü akımlar iter."
+  },
+  {
+    "id": "q11-17",
+    "kazanim": "11.2.4.4",
+    "soru": "Dikdörtgen akım halkasına etkiyen tork hangi durumda maksimumdur?",
+    "secenekler": [
+      "Halka normali B'ye paralel",
+      "Halka düzlemi B'ye paralel (normal B'ye dik)",
+      "Normal B ile 45°",
+      "Hiçbir zaman"
+    ],
+    "dogru": 1,
+    "aciklama": "τ = NBIA sinθ; θ normal ile B arasındaki açıdır, θ = 90° için maksimum."
+  },
+  {
+    "id": "q11-58",
+    "kazanim": "11.2.4.4",
+    "soru": "Akım halkasının sarım sayısı 2 katına çıkarılırsa (diğer büyüklükler sabit) torku nasıl değişir?",
+    "secenekler": [
+      "4 katına çıkar",
+      "2 katına çıkar",
+      "Yarıya iner",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "τ = NBIA sinθ sarım sayısıyla doğru orantılıdır."
+  },
+  {
+    "id": "q11-59",
+    "kazanim": "11.2.4.4",
+    "soru": "DC motorda komütatörün görevi nedir?",
+    "secenekler": [
+      "Direnci azaltmak",
+      "Gerilimi yükseltmek",
+      "Manyetik alanı oluşturmak",
+      "Her yarım turda akım yönünü değiştirerek torkun yönünü korumak"
+    ],
+    "dogru": 3,
+    "aciklama": "Akım yönü değişmezse halka belirli bir konumda geri döner; komütatör sürekli dönmeyi sağlar."
+  },
+  {
+    "id": "q11-18",
+    "kazanim": "11.2.4.5",
+    "soru": "B'ye dik giren yüklü parçacığın çember yarıçapı r = mv/(qB) ile verilir. B 2 katına çıkarılırsa r nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Yarıya iner",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "r ∝ 1/B."
+  },
+  {
+    "id": "q11-19",
+    "kazanim": "11.2.4.5",
+    "soru": "Çember hareketinin periyodu aşağıdakilerden hangisine bağlı değildir?",
+    "secenekler": [
+      "Kütle",
+      "Yük",
+      "Manyetik alan",
+      "Hız"
+    ],
+    "dogru": 3,
+    "aciklama": "T = 2πm/(qB) hızdan bağımsızdır."
+  },
+  {
+    "id": "q11-60",
+    "kazanim": "11.2.4.5",
+    "soru": "B'ye dik giren yüklü parçacık çember çizerken kinetik enerjisi nasıl değişir?",
+    "secenekler": [
+      "Azalır",
+      "Değişmez",
+      "Periyodik olarak değişir",
+      "Artar"
+    ],
+    "dogru": 1,
+    "aciklama": "Manyetik kuvvet hıza diktir ve iş yapmaz; hız büyüklüğü ve kinetik enerji sabittir."
+  },
+  {
+    "id": "q11-21",
+    "kazanim": "11.2.4.6",
+    "soru": "Yüzey normali B'ye dik ise yüzeyden geçen manyetik akı kaçtır?",
+    "secenekler": [
+      "BA",
+      "BA/2",
+      "Sıfır",
+      "−BA"
+    ],
+    "dogru": 2,
+    "aciklama": "Φ = BA cosθ, θ = 90° ⇒ Φ = 0."
+  },
+  {
+    "id": "q11-61",
+    "kazanim": "11.2.4.6",
+    "soru": "B = 0,2 T'lık alan, alanı 0,05 m² olan yüzeyin normaline paraleldir. Yüzeyden geçen akı kaç Wb'dir?",
+    "secenekler": [
+      "0,0087",
+      "0,25",
+      "0,01",
+      "4"
+    ],
+    "dogru": 2,
+    "aciklama": "Φ = BA cos0° = 0,2 · 0,05 = 0,01 Wb."
+  },
+  {
+    "id": "q11-62",
+    "kazanim": "11.2.4.6",
+    "soru": "Manyetik akının SI birimi nedir?",
+    "secenekler": [
+      "Farad",
+      "Tesla",
+      "Henry",
+      "Weber (T·m²)"
+    ],
+    "dogru": 3,
+    "aciklama": "Φ = BA olduğundan birimi T·m² = Wb'dir."
+  },
+  {
+    "id": "q11-22",
+    "kazanim": "11.2.4.7",
+    "soru": "Lenz yasası hangi korunum ilkesiyle uyumludur?",
+    "secenekler": [
+      "Yük korunumu",
+      "Enerji korunumu",
+      "Momentum korunumu",
+      "Kütle korunumu"
+    ],
+    "dogru": 1,
+    "aciklama": "İndüksiyon akımı değişime karşı koymasaydı enerji yoktan var olurdu."
+  },
+  {
+    "id": "q11-63",
+    "kazanim": "11.2.4.7",
+    "soru": "Aşağıdakilerden hangisinde halkada indüksiyon akımı oluşmaz?",
+    "secenekler": [
+      "Alanın şiddeti değişirse",
+      "Mıknatıs halkaya yaklaştırılırsa",
+      "Halkadan geçen akı sabit kalırsa",
+      "Halkanın alanı değiştirilirse"
+    ],
+    "dogru": 2,
+    "aciklama": "İndüksiyon akımı için akının değişmesi gerekir; sabit akıda EMK sıfırdır."
+  },
+  {
+    "id": "q11-64",
+    "kazanim": "11.2.4.7",
+    "soru": "Lenz yasasına göre mıknatısın N kutbu halkaya yaklaşırken halkanın mıknatısa bakan yüzü nasıl davranır?",
+    "secenekler": [
+      "Önce S sonra N olur",
+      "N kutbu gibi davranır (mıknatısı iter)",
+      "Kutupsuz kalır",
+      "S kutbu gibi davranır"
+    ],
+    "dogru": 1,
+    "aciklama": "İndüksiyon alanı akı artışına karşı koyar, mıknatısın yaklaşmasını engelleyecek şekilde iter."
+  },
+  {
+    "id": "q11-23",
+    "kazanim": "11.2.4.8",
+    "soru": "100 sarımlı bir halkada 0,1 s içinde akı 0,02 Wb değişirse indüksiyon EMK'sının büyüklüğü kaç V'tur?",
+    "secenekler": [
+      "0,2",
+      "2",
+      "20",
+      "200"
+    ],
+    "dogru": 2,
+    "aciklama": "|ε| = N·ΔΦ/Δt = 100·0,02/0,1 = 20 V."
+  },
+  {
+    "id": "q11-65",
+    "kazanim": "11.2.4.8",
+    "soru": "N = 50 sarımlı bir bobinde akı 0,4 s'de 0,2 Wb'den 0,6 Wb'ye çıkıyor. İndüksiyon EMK'sının büyüklüğü kaç V'tur?",
+    "secenekler": [
+      "0,5",
+      "20",
+      "50",
+      "200"
+    ],
+    "dogru": 2,
+    "aciklama": "|ε| = N·ΔΦ/Δt = 50 · 0,4 / 0,4 = 50 V."
+  },
+  {
+    "id": "q11-66",
+    "kazanim": "11.2.4.8",
+    "soru": "Aynı akı değişimi yarı sürede gerçekleşirse indüksiyon EMK'sı nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Değişmez",
+      "Yarıya iner",
+      "4 katına çıkar"
+    ],
+    "dogru": 0,
+    "aciklama": "|ε| = NΔΦ/Δt; süre yarıya inerse EMK 2 katına çıkar."
+  },
+  {
+    "id": "q11-24",
+    "kazanim": "11.2.4.9",
+    "soru": "L = 2 H'lik bobinde akım 0,5 s'de 3 A değişirse öz-indüksiyon EMK'sının büyüklüğü kaç V'tur?",
+    "secenekler": [
+      "3",
+      "6",
+      "12",
+      "0,75"
+    ],
+    "dogru": 2,
+    "aciklama": "|ε| = L·ΔI/Δt = 2·3/0,5 = 12 V."
+  },
+  {
+    "id": "q11-67",
+    "kazanim": "11.2.4.9",
+    "soru": "Bobinin öz-indüksiyon katsayısı 2 katına çıkarılırsa aynı akım değişiminde öz-indüksiyon EMK'sı nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "|ε| = L·ΔI/Δt endüktansla doğru orantılıdır."
+  },
+  {
+    "id": "q11-68",
+    "kazanim": "11.2.4.9",
+    "soru": "Bobinli bir devrenin anahtarı açılırken anahtar uçlarında kıvılcım çıkmasının nedeni nedir?",
+    "secenekler": [
+      "Pilin geriliminin artması",
+      "Devre direncinin sıfırlanması",
+      "Akım hızla azalırken büyük bir öz-indüksiyon EMK'sının oluşması",
+      "Bobinin yüklenmesi"
+    ],
+    "dogru": 2,
+    "aciklama": "Akım çok kısa sürede azalınca ΔI/Δt büyür ve ε = −L ΔI/Δt çok yüksek değere ulaşabilir."
+  },
+  {
+    "id": "q11-20",
+    "kazanim": "11.2.4.10",
+    "soru": "E ve B alanlarının birbirine dik olduğu hız seçicide düz giden parçacığın hızı nedir?",
+    "secenekler": [
+      "E·B",
+      "E/B",
+      "B/E",
+      "E + B"
+    ],
+    "dogru": 1,
+    "aciklama": "qE = qvB ⇒ v = E/B."
+  },
+  {
+    "id": "q11-69",
+    "kazanim": "11.2.4.10",
+    "soru": "Hız seçicide E = 2000 V/m ve B = 0,5 T ise sapmadan geçen parçacığın hızı kaç m/s'dir?",
+    "secenekler": [
+      "2000,5",
+      "0,00025",
+      "4000",
+      "1000"
+    ],
+    "dogru": 2,
+    "aciklama": "v = E/B = 2000/0,5 = 4000 m/s."
+  },
+  {
+    "id": "q11-70",
+    "kazanim": "11.2.4.10",
+    "soru": "Hız seçiciden sapmadan geçen parçacığın hızı için hangisi doğrudur?",
+    "secenekler": [
+      "Yükün işaretine ve kütleye bağlı değildir, yalnız E/B'ye eşittir",
+      "Yükün büyüklüğüne bağlıdır",
+      "Pozitif yükler için farklıdır",
+      "Kütleye bağlıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "qE = qvB denkleminde q sadeleşir: v = E/B."
+  },
+  {
+    "id": "q11-25",
+    "kazanim": "11.2.4.11",
+    "soru": "B = 0,5 T'lık alana dik, 5 m/s hızla hareket eden 0,4 m'lik çubukta oluşan EMK kaç V'tur?",
+    "secenekler": [
+      "0,1",
+      "1",
+      "10",
+      "2,5"
+    ],
+    "dogru": 1,
+    "aciklama": "ε = Bℓv = 0,5·0,4·5 = 1 V."
+  },
+  {
+    "id": "q11-71",
+    "kazanim": "11.2.4.11",
+    "soru": "B = 0,2 T'lık alana dik olarak 4 m/s hızla hareket eden 0,5 m'lik çubukta oluşan EMK kaç V'tur?",
+    "secenekler": [
+      "1,6",
+      "0,4",
+      "0,1",
+      "10"
+    ],
+    "dogru": 1,
+    "aciklama": "ε = Bℓv = 0,2 · 0,5 · 4 = 0,4 V."
+  },
+  {
+    "id": "q11-72",
+    "kazanim": "11.2.4.11",
+    "soru": "Düzgün alanda dönen jeneratör çerçevesinde EMK, çerçeve düzlemi alana göre hangi konumdayken maksimumdur?",
+    "secenekler": [
+      "Hiçbir konumda",
+      "Düzlem alana dikken (akı en büyük)",
+      "45°'deyken",
+      "Düzlem alana paralelken (akı sıfır, değişim hızı en büyük)"
+    ],
+    "dogru": 3,
+    "aciklama": "ε = NBAω sinωt; akı Φ = BA cosωt sıfırken değişim hızı en büyüktür."
+  },
+  {
+    "id": "q11-26",
+    "kazanim": "11.2.5.1",
+    "soru": "Şebeke gerilimi 220 V (etkin) ise tepe değeri yaklaşık kaç V'tur?",
+    "secenekler": [
+      "155",
+      "220",
+      "311",
+      "440"
+    ],
+    "dogru": 2,
+    "aciklama": "V_maks = √2·220 ≈ 311 V."
+  },
+  {
+    "id": "q11-73",
+    "kazanim": "11.2.5.1",
+    "soru": "Frekansı 50 Hz olan alternatif akımın periyodu kaç ms'dir?",
+    "secenekler": [
+      "200",
+      "20",
+      "50",
+      "0,02"
+    ],
+    "dogru": 1,
+    "aciklama": "T = 1/f = 1/50 s = 0,02 s = 20 ms."
+  },
+  {
+    "id": "q11-74",
+    "kazanim": "11.2.5.1",
+    "soru": "Sinüsoidal alternatif akımın bir periyottaki ortalama değeri nedir?",
+    "secenekler": [
+      "Etkin değer",
+      "Tepe değerin yarısı",
+      "Sıfır",
+      "Tepe değer"
+    ],
+    "dogru": 2,
+    "aciklama": "Pozitif ve negatif yarım dalgalar birbirini götürür; ortalama sıfırdır."
+  },
+  {
+    "id": "q11-27",
+    "kazanim": "11.2.5.2",
+    "soru": "AC için etkin değer neyi ifade eder?",
+    "secenekler": [
+      "Aynı ısıtmayı yapan DC değeri",
+      "Ortalama değeri",
+      "Tepe değeri",
+      "En küçük değeri"
+    ],
+    "dogru": 0,
+    "aciklama": "Etkin değer, dirençte aynı ortalama gücü üreten DC değerdir."
+  },
+  {
+    "id": "q11-75",
+    "kazanim": "11.2.5.2",
+    "soru": "Tepe değeri 100 V olan sinüsoidal gerilimin etkin değeri yaklaşık kaç V'tur?",
+    "secenekler": [
+      "100",
+      "141",
+      "50",
+      "70,7"
+    ],
+    "dogru": 3,
+    "aciklama": "V_etkin = V_maks/√2 ≈ 70,7 V."
+  },
+  {
+    "id": "q11-76",
+    "kazanim": "11.2.5.2",
+    "soru": "Etkin değeri 220 V olan AC kaynağa 100 Ω'luk direnç bağlanırsa ortalama güç kaç W olur?",
+    "secenekler": [
+      "2,2",
+      "220",
+      "484",
+      "968"
+    ],
+    "dogru": 2,
+    "aciklama": "P = V_etkin²/R = 220²/100 = 484 W."
+  },
+  {
+    "id": "q11-28",
+    "kazanim": "11.2.5.3",
+    "soru": "Saf bobinin AC akıma karşı gösterdiği direnç (X_L) frekansla nasıl değişir?",
+    "secenekler": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Sıfır olur"
+    ],
+    "dogru": 0,
+    "aciklama": "X_L = 2πfL, frekansla doğru orantılıdır."
+  },
+  {
+    "id": "q11-77",
+    "kazanim": "11.2.5.3",
+    "soru": "Saf kapasitif AC devresinde frekans artırılırsa sığaç reaktansı (X_C) nasıl değişir?",
+    "secenekler": [
+      "Değişmez",
+      "Artar",
+      "Azalır",
+      "Sıfır olur"
+    ],
+    "dogru": 2,
+    "aciklama": "X_C = 1/(2πfC) frekansla ters orantılıdır."
+  },
+  {
+    "id": "q11-78",
+    "kazanim": "11.2.5.3",
+    "soru": "Saf dirençli bir AC devresinde akım ve gerilim arasındaki faz farkı kaç derecedir?",
+    "secenekler": [
+      "45°",
+      "0°",
+      "180°",
+      "90°"
+    ],
+    "dogru": 1,
+    "aciklama": "Dirençte akım ve gerilim aynı fazdadır."
+  },
+  {
+    "id": "q11-29",
+    "kazanim": "11.2.5.4",
+    "soru": "Seri RLC devresi rezonanstayken hangisi doğrudur?",
+    "secenekler": [
+      "Z maksimumdur",
+      "Z = R'dir ve akım maksimumdur",
+      "Akım sıfırdır",
+      "Faz farkı 90°'dir"
+    ],
+    "dogru": 1,
+    "aciklama": "X_L = X_C ⇒ Z = R; akım en büyüktür ve φ = 0°'dir."
+  },
+  {
+    "id": "q11-79",
+    "kazanim": "11.2.5.4",
+    "soru": "L = 0,1 H ve C = 10 µF olan seri RLC devresinin rezonans frekansı yaklaşık kaç Hz'dir?",
+    "secenekler": [
+      "≈ 50",
+      "≈ 16",
+      "≈ 1592",
+      "≈ 159"
+    ],
+    "dogru": 3,
+    "aciklama": "f₀ = 1/(2π√(LC)) = 1/(2π · 10⁻³) ≈ 159 Hz."
+  },
+  {
+    "id": "q11-80",
+    "kazanim": "11.2.5.4",
+    "soru": "Seri RLC devresinde X_L > X_C ise devre nasıl davranır?",
+    "secenekler": [
+      "Tamamen dirençli",
+      "Rezonanstadır",
+      "Endüktif (akım gerilimden geridedir)",
+      "Kapasitif (akım gerilimden ileridedir)"
+    ],
+    "dogru": 2,
+    "aciklama": "X_L − X_C > 0 ise faz açısı pozitiftir; akım gerilimden geri kalır."
+  },
+  {
+    "id": "q11-30",
+    "kazanim": "11.2.6.1",
+    "soru": "İdeal transformatörde N_p = 500, N_s = 50 ve V_p = 220 V ise V_s kaç V'tur?",
+    "secenekler": [
+      "22",
+      "2200",
+      "110",
+      "44"
+    ],
+    "dogru": 0,
+    "aciklama": "V_s = V_p·N_s/N_p = 22 V."
+  },
+  {
+    "id": "q11-31",
+    "kazanim": "11.2.6.1",
+    "soru": "Sargı sayısı birincilde 500, ikincilde 50 olan transformatör ne tür bir transformatördür?",
+    "secenekler": [
+      "Yükseltici",
+      "Alçaltıcı",
+      "Ayırıcı",
+      "Doğrultucu"
+    ],
+    "dogru": 1,
+    "aciklama": "N_s < N_p ⇒ gerilimi düşürür (alçaltıcı)."
+  },
+  {
+    "id": "q11-81",
+    "kazanim": "11.2.6.1",
+    "soru": "İdeal bir transformatörün birincil gücü 100 W ise ikincil gücü kaç W'tır?",
+    "secenekler": [
+      "100",
+      "Gerilime bağlı olduğundan belirlenemez",
+      "10",
+      "1000"
+    ],
+    "dogru": 0,
+    "aciklama": "İdeal transformatörde güç korunur: P_s = P_p."
+  }
+]

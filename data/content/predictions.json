@@ -1,0 +1,647 @@
+[
+  {
+    "id": "tg-akim-1",
+    "sayfa": "akim_direnc",
+    "kazanim": "10.1.1.2",
+    "soru": "Aynı malzemeden ve aynı çaptaki telin uzunluğu 2 katına çıkarılırsa direnci nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "R = ρ·ℓ/A bağıntısında direnç uzunlukla doğru orantılıdır; ℓ iki katına çıkınca R de iki katına çıkar.",
+    "ipucu": "Uzunluk kaydırıcısını 2 katına çıkar ve R değerini karşılaştır."
+  },
+  {
+    "id": "tg-akim-2",
+    "sayfa": "akim_direnc",
+    "kazanim": "10.1.1.2",
+    "soru": "Telin çapı 2 katına çıkarılırsa (uzunluk ve malzeme aynı) direnç nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Yarıya iner",
+      "1/4'üne iner",
+      "Değişmez"
+    ],
+    "dogru": 2,
+    "aciklama": "Kesit alanı çapın karesiyle orantılıdır (A ∝ d²). Çap 2 katına çıkınca alan 4 katına, direnç 1/4'üne iner.",
+    "ipucu": "Çap kaydırıcısını değiştirirken alanın nasıl değiştiğine de bak."
+  },
+  {
+    "id": "tg-akim-3",
+    "sayfa": "akim_direnc",
+    "kazanim": "10.1.1.1",
+    "soru": "Bir iletkenin kesitinden 1 dakikada 120 C yük geçiyor. Akım şiddeti kaçtır?",
+    "secenekler": [
+      "0,5 A",
+      "2 A",
+      "120 A",
+      "7200 A"
+    ],
+    "dogru": 1,
+    "aciklama": "I = q/t = 120 C / 60 s = 2 A. Zamanı saniyeye çevirmeyi unutma.",
+    "ipucu": "Yük ve süre kaydırıcılarıyla aynı oranı yakala."
+  },
+  {
+    "id": "tg-ohm-1",
+    "sayfa": "ohm_devreler",
+    "kazanim": "10.1.2.1",
+    "soru": "Direnç sabitken uygulanan gerilim 2 katına çıkarılırsa akım nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "Omik iletkende I = V/R: akım gerilimle doğru orantılıdır; V–I grafiği orijinden geçen doğrudur.",
+    "ipucu": "V–I grafiğinde ölçüm noktasının doğru üzerinde kaydığını izle."
+  },
+  {
+    "id": "tg-ohm-2",
+    "sayfa": "ohm_devreler",
+    "kazanim": "10.1.2.2",
+    "soru": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç ne olur?",
+    "secenekler": [
+      "9 Ω",
+      "4,5 Ω",
+      "3 Ω ile 6 Ω arasında",
+      "3 Ω'dan küçük"
+    ],
+    "dogru": 3,
+    "aciklama": "Paralelde 1/R = 1/6 + 1/3 = 1/2 ⇒ R = 2 Ω. Eşdeğer direnç her zaman en küçük dirençten küçüktür.",
+    "ipucu": "Paralel seçeneğinde eşdeğer direnci en küçük kolla karşılaştır."
+  },
+  {
+    "id": "tg-ohm-3",
+    "sayfa": "ohm_devreler",
+    "kazanim": "10.1.2.2",
+    "soru": "Seri bağlı iki dirençten R₁ = 2R₂ ise hangisinin uçlarındaki gerilim daha büyüktür?",
+    "secenekler": [
+      "R₁'in",
+      "R₂'nin",
+      "İkisi eşittir",
+      "Akıma bağlıdır"
+    ],
+    "dogru": 0,
+    "aciklama": "Seride akım ortaktır; V = I·R olduğundan büyük direnç daha büyük gerilim düşümü yaşar.",
+    "ipucu": "Seri devrede gerilim düşümlerinin dirençle orantılı olduğuna dikkat et."
+  },
+  {
+    "id": "tg-guc-1",
+    "sayfa": "guc_guvenlik",
+    "kazanim": "10.1.2.4",
+    "soru": "Aynı prize paralel yeni bir cihaz bağlanınca toplam akım nasıl değişir?",
+    "secenekler": [
+      "Azalır",
+      "Değişmez",
+      "Artar",
+      "Sıfır olur"
+    ],
+    "dogru": 2,
+    "aciklama": "Paralel bağlı cihazların akımları toplanır: I_toplam = ΣP/V. Akım sigorta değerini aşarsa sigorta atar.",
+    "ipucu": "Cihaz ekledikçe toplam akım çubuğunu ve sigorta eşiğini izle."
+  },
+  {
+    "id": "tg-guc-2",
+    "sayfa": "guc_guvenlik",
+    "kazanim": "10.1.2.3",
+    "soru": "Gerilim 220 V sabitken bir ısıtıcının direnci yarıya inerse gücü nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "P = V²/R olduğundan direnç yarıya inince güç 2 katına çıkar.",
+    "ipucu": "Direnç kaydırıcısını azalt ve gücü karşılaştır."
+  },
+  {
+    "id": "tg-man-1",
+    "sayfa": "manyetizma",
+    "kazanim": "10.1.4.1",
+    "soru": "Akım geçen uzun düz telden uzaklaştıkça manyetik alan şiddeti nasıl değişir?",
+    "secenekler": [
+      "Değişmez",
+      "Artar",
+      "Uzaklıkla ters orantılı olarak azalır",
+      "Uzaklığın karesiyle artar"
+    ],
+    "dogru": 2,
+    "aciklama": "B = μ₀I/(2πr): alan şiddeti telden uzaklıkla ters orantılı azalır.",
+    "ipucu": "Tele uzaklığı değiştirip B değerini izle."
+  },
+  {
+    "id": "tg-man-2",
+    "sayfa": "manyetizma",
+    "kazanim": "10.1.4.2",
+    "soru": "Kuzey–güney doğrultusundaki pusulanın üstünden, bu doğrultuya paralel tel geçip akım verilirse iğne ne yapar?",
+    "secenekler": [
+      "Hiç sapmaz",
+      "Tel alanı ile Dünya alanının bileşkesi yönüne sapar",
+      "Tele doğru çekilir",
+      "Güneyi gösterir"
+    ],
+    "dogru": 1,
+    "aciklama": "İğne, bulunduğu yerdeki toplam alan doğrultusunu gösterir. Tel alanı Dünya'nın yatay bileşenine dik olduğundan iğne bileşke yönüne sapar (tan θ = B_tel/B_yatay).",
+    "ipucu": "Akımı artır; sapma açısının nasıl büyüdüğüne bak."
+  },
+  {
+    "id": "tg-man-3",
+    "sayfa": "manyetizma",
+    "kazanim": "10.1.3.1",
+    "soru": "Çubuk mıknatısın dışındaki manyetik alan çizgileri hangi yönde ilerler?",
+    "secenekler": [
+      "Güney kutuptan kuzeye",
+      "Kuzey kutuptan güneye",
+      "Kutuplara dik",
+      "Çizgiler kapalı değildir"
+    ],
+    "dogru": 1,
+    "aciklama": "Dışarıda alan çizgileri N'den S'ye gider ve mıknatısın içinden S'den N'ye devam ederek kapalı eğriler oluşturur.",
+    "ipucu": "Pusula iğnelerinin ok yönünü takip et."
+  },
+  {
+    "id": "tg-ek-1",
+    "sayfa": "elektrik_kuvvet",
+    "kazanim": "11.2.1.1",
+    "soru": "İki noktasal yük arasındaki uzaklık 2 katına çıkarılırsa aralarındaki Coulomb kuvveti nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "1/4'üne iner",
+      "2 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "F = kq₁q₂/r²: kuvvet uzaklığın karesiyle ters orantılıdır.",
+    "ipucu": "Uzaklık kaydırıcısıyla kuvveti karşılaştır."
+  },
+  {
+    "id": "tg-ek-2",
+    "sayfa": "elektrik_kuvvet",
+    "kazanim": "11.2.1.2",
+    "soru": "Eşit büyüklükte iki pozitif yükün tam orta noktasında elektrik alan nasıl olur?",
+    "secenekler": [
+      "Sıfır",
+      "İki alanın toplamı kadar",
+      "Yalnızca bir yükün alanı kadar",
+      "Sonsuz"
+    ],
+    "dogru": 0,
+    "aciklama": "Orta noktada iki alan eşit büyüklükte ve zıt yöndedir; bileşke alan sıfırdır.",
+    "ipucu": "Alan çizgilerinin orta noktada nasıl ayrıldığını gözle."
+  },
+  {
+    "id": "tg-pt-1",
+    "sayfa": "potansiyel",
+    "kazanim": "11.2.2.1",
+    "soru": "Pozitif bir deneme yükü pozitif noktasal yüke yaklaştırılırsa potansiyel enerjisi nasıl değişir?",
+    "secenekler": [
+      "Azalır",
+      "Değişmez",
+      "Artar",
+      "Önce azalır sonra artar"
+    ],
+    "dogru": 2,
+    "aciklama": "Aynı işaretli yükler birbirini iter; yaklaştırmak için dış iş yapılır, U = kq₁q₂/r artar.",
+    "ipucu": "Deneme yükünün konumunu yaklaştır ve U değerini izle."
+  },
+  {
+    "id": "tg-pt-2",
+    "sayfa": "potansiyel",
+    "kazanim": "11.2.2.3",
+    "soru": "Eşit büyüklükte, zıt işaretli iki yükün tam orta noktasında potansiyel ve alan için ne söylenir?",
+    "secenekler": [
+      "İkisi de sıfırdır",
+      "Potansiyel sıfır, alan sıfır değildir",
+      "Potansiyel sıfır değil, alan sıfırdır",
+      "İkisi de sıfır değildir"
+    ],
+    "dogru": 1,
+    "aciklama": "V skalerdir ve zıt işaretli katkılar birbirini götürür (V=0). Alan vektörel olup iki katkı aynı yöndedir; E ≠ 0.",
+    "ipucu": "Profil grafiğinde x=0'daki değere ve alan oklarına bak."
+  },
+  {
+    "id": "tg-ds-1",
+    "sayfa": "duzgun_alan_siga",
+    "kazanim": "11.2.3.2",
+    "soru": "Levhalar arasındaki gerilim sabit tutulup levhalar arası uzaklık 2 katına çıkarılırsa alan şiddeti nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Yarıya iner",
+      "Değişmez",
+      "4 katına çıkar"
+    ],
+    "dogru": 1,
+    "aciklama": "E = V/d: gerilim sabit, d iki katına çıkınca E yarıya iner.",
+    "ipucu": "Aralık kaydırıcısıyla E değerini karşılaştır."
+  },
+  {
+    "id": "tg-ds-2",
+    "sayfa": "duzgun_alan_siga",
+    "kazanim": "11.2.3.5",
+    "soru": "Paralel levhalı sığaçta levhalar arası uzaklık artırılırsa sığa nasıl değişir?",
+    "secenekler": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "dogru": 1,
+    "aciklama": "C = ε₀ε_r·A/d: sığa uzaklıkla ters orantılıdır.",
+    "ipucu": "Aralık değerini artırıp C göstergesini izle."
+  },
+  {
+    "id": "tg-ds-3",
+    "sayfa": "duzgun_alan_siga",
+    "kazanim": "11.2.3.3",
+    "soru": "Aynı düzgün alanda bir elektron ve bir proton serbest bırakılırsa ivmeleri için ne söylenir?",
+    "secenekler": [
+      "Aynıdır",
+      "Elektronun ivmesi çok daha büyüktür",
+      "Protonun ivmesi çok daha büyüktür",
+      "İkisi de ivmelenmez"
+    ],
+    "dogru": 1,
+    "aciklama": "a = qE/m: yük büyüklükleri eşit ama elektronun kütlesi protonunkinden yaklaşık 1836 kat küçüktür.",
+    "ipucu": "Parçacık türünü değiştirip yörüngedeki sapmayı karşılaştır."
+  },
+  {
+    "id": "tg-ma-1",
+    "sayfa": "manyetik_alan",
+    "kazanim": "11.2.4.2",
+    "soru": "Uzun bir bobinde sarım yoğunluğu (sarım/m) 2 katına çıkarılırsa (akım aynı) iç alan nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "B = μ₀nI: alan sarım yoğunluğuyla doğru orantılıdır.",
+    "ipucu": "n kaydırıcısını değiştirip B değerini oku."
+  },
+  {
+    "id": "tg-ma-2",
+    "sayfa": "manyetik_alan",
+    "kazanim": "11.2.4.1",
+    "soru": "Dairesel halkanın yarıçapı 2 katına çıkarılırsa (akım aynı) merkezdeki alan nasıl değişir?",
+    "secenekler": [
+      "2 katına çıkar",
+      "Yarıya iner",
+      "4 katına çıkar",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Merkezde B = μ₀NI/(2R): yarıçapla ters orantılıdır.",
+    "ipucu": "Yarıçapı değiştirip eksen grafiğindeki B(0) değerine bak."
+  },
+  {
+    "id": "tg-mk-1",
+    "sayfa": "manyetik_kuvvet",
+    "kazanim": "11.2.4.3",
+    "soru": "Yüklü bir parçacık manyetik alana paralel hareket ederse üzerine etkiyen manyetik kuvvet nasıl olur?",
+    "secenekler": [
+      "Maksimum",
+      "Sıfır",
+      "Yükle orantılı artar",
+      "Hıza dik yönde sabit"
+    ],
+    "dogru": 1,
+    "aciklama": "F = |q|vB sinθ; θ = 0° için sinθ = 0 olduğundan kuvvet sıfırdır.",
+    "ipucu": "Açıyı 0°'ye getir ve kuvvet değerini oku."
+  },
+  {
+    "id": "tg-mk-2",
+    "sayfa": "manyetik_kuvvet",
+    "kazanim": "11.2.4.3",
+    "soru": "Aynı yönde akım taşıyan iki paralel tel birbirine nasıl etki eder?",
+    "secenekler": [
+      "Birbirini iter",
+      "Birbirini çeker",
+      "Etkileşmez",
+      "Önce çeker sonra iter"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı yönlü akımlar birbirini çeker, zıt yönlüler iter. Kuvvet F/ℓ = μ₀I₁I₂/(2πd).",
+    "ipucu": "Akım işaretini değiştirip etkileşim sözcüğünü izle."
+  },
+  {
+    "id": "tg-mk-3",
+    "sayfa": "manyetik_kuvvet",
+    "kazanim": "11.2.4.4",
+    "soru": "Akım halkasının normali manyetik alanla aynı doğrultudaysa (θ = 0°) halkaya etkiyen tork nasıl olur?",
+    "secenekler": [
+      "Maksimum",
+      "Sıfır",
+      "Yarı değer",
+      "Negatif sonsuz"
+    ],
+    "dogru": 1,
+    "aciklama": "τ = NBIA sinθ; θ = 0° için tork sıfırdır (denge konumu).",
+    "ipucu": "Tork–açı grafiğinde θ = 0° noktasına bak."
+  },
+  {
+    "id": "tg-lo-1",
+    "sayfa": "lorentz",
+    "kazanim": "11.2.4.5",
+    "soru": "Manyetik alana dik giren yüklü parçacığın hızı 2 katına çıkarılırsa çember yarıçapı ve periyodu nasıl değişir?",
+    "secenekler": [
+      "Yarıçap 2 katı, periyot değişmez",
+      "Yarıçap değişmez, periyot 2 katı",
+      "İkisi de 2 katı",
+      "İkisi de yarıya iner"
+    ],
+    "dogru": 0,
+    "aciklama": "r = mv/(qB) hızla orantılıdır; T = 2πm/(qB) hızdan bağımsızdır.",
+    "ipucu": "Hız kaydırıcısını değiştirip yarıçap ve periyot değerlerine bak."
+  },
+  {
+    "id": "tg-lo-2",
+    "sayfa": "lorentz",
+    "kazanim": "11.2.4.10",
+    "soru": "Hız seçicide (E ve B birbirine dik) belirlenen hızdan daha hızlı giren yüklü parçacığa ne olur?",
+    "secenekler": [
+      "Düz gider",
+      "Manyetik kuvvetin yönüne sapar",
+      "Durur",
+      "Elektrik alan yönünde gider"
+    ],
+    "dogru": 1,
+    "aciklama": "v > E/B olduğunda qvB > qE olur; manyetik kuvvet baskındır ve parçacık o yöne sapar.",
+    "ipucu": "Hızı E/B değerinin üstüne çıkar ve sapma yönüne bak."
+  },
+  {
+    "id": "tg-fl-1",
+    "sayfa": "faraday_lenz",
+    "kazanim": "11.2.4.7",
+    "soru": "Mıknatıs halkaya yaklaşırken ve uzaklaşırken indüksiyon akımının yönü için ne söylenir?",
+    "secenekler": [
+      "Aynıdır",
+      "Zıttır",
+      "Hiç akım oluşmaz",
+      "Yalnızca yaklaşırken akım oluşur"
+    ],
+    "dogru": 1,
+    "aciklama": "Akı artarken ve azalırken Lenz yasası gereği indüksiyon akımı zıt yönlerde olur; EMK grafiği işaret değiştirir.",
+    "ipucu": "EMK grafiğinde pozitif ve negatif tepeleri karşılaştır."
+  },
+  {
+    "id": "tg-fl-2",
+    "sayfa": "faraday_lenz",
+    "kazanim": "11.2.4.8",
+    "soru": "Mıknatıs halkanın içinde sabit dururken indüksiyon EMK'sı nasıl olur?",
+    "secenekler": [
+      "Maksimum",
+      "Sıfır",
+      "Negatif",
+      "Sürekli artar"
+    ],
+    "dogru": 1,
+    "aciklama": "Akı değişmiyorsa (dΦ/dt = 0) EMK sıfırdır; EMK akının kendisine değil, değişim hızına bağlıdır.",
+    "ipucu": "Φ(t) eğrisinin zirvesindeki eğime ve ε değerine bak."
+  },
+  {
+    "id": "tg-fl-3",
+    "sayfa": "faraday_lenz",
+    "kazanim": "11.2.4.8",
+    "soru": "Mıknatıs halkadan 2 kat hızlı geçirilirse tepe EMK değeri nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "Yaklaşık 2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "Akı–konum eğrisi aynıdır ama aynı değişim yarı sürede olur; dΦ/dt ve dolayısıyla EMK ≈ 2 katına çıkar.",
+    "ipucu": "Hız kaydırıcısını 2 katına çıkarıp tepe ε değerini karşılaştır."
+  },
+  {
+    "id": "tg-ac-1",
+    "sayfa": "ac_transformer",
+    "kazanim": "11.2.5.2",
+    "soru": "Şebeke gerilimi 220 V (etkin) ise gerilimin tepe değeri yaklaşık kaçtır?",
+    "secenekler": [
+      "155 V",
+      "220 V",
+      "311 V",
+      "440 V"
+    ],
+    "dogru": 2,
+    "aciklama": "V_maks = √2·V_etkin ≈ 1,414 × 220 ≈ 311 V.",
+    "ipucu": "AC grafiğinde tepe ve etkin değer çizgilerini karşılaştır."
+  },
+  {
+    "id": "tg-ac-2",
+    "sayfa": "ac_transformer",
+    "kazanim": "11.2.5.4",
+    "soru": "Seri RLC devresinde frekans rezonans frekansına getirilirse empedans nasıl olur?",
+    "secenekler": [
+      "Maksimum olur",
+      "Minimum olur (Z = R)",
+      "Sıfır olur",
+      "Değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "Rezonansta X_L = X_C olur, Z = R minimumdur ve akım maksimumdur.",
+    "ipucu": "Frekansı f₀'a yaklaştırırken Z–f eğrisini izle."
+  },
+  {
+    "id": "tg-ac-3",
+    "sayfa": "ac_transformer",
+    "kazanim": "11.2.6.1",
+    "soru": "İdeal transformatörde N_p = 1000, N_s = 100 ise gerilim ve akım nasıl değişir?",
+    "secenekler": [
+      "Gerilim 10 kat artar, akım 10 kat azalır",
+      "Gerilim 10 kat azalır, akım 10 kat artar",
+      "İkisi de 10 kat azalır",
+      "İkisi de değişmez"
+    ],
+    "dogru": 1,
+    "aciklama": "V_s/V_p = N_s/N_p = 1/10; güç korunduğundan I_s = 10·I_p.",
+    "ipucu": "Giriş ve çıkış güç değerlerini karşılaştır."
+  },
+  {
+    "id": "tg-lc-1",
+    "sayfa": "ac_transformer",
+    "kazanim": "11.2.5.4",
+    "soru": "LC devresinde sığaç tamamen boşaldığı anda toplam enerji nerededir?",
+    "secenekler": [
+      "Tamamen sığaçtadır",
+      "Tamamen bobinin manyetik alanındadır",
+      "Yarısı sığaçta, yarısı bobindedir",
+      "Enerji kaybolmuştur"
+    ],
+    "dogru": 1,
+    "aciklama": "Dirençsiz LC devresinde enerji elektrik alandan manyetik alana gidip gelir; sığaç boşken U_C = 0 ve tüm enerji U_L = ½Li²'dedir. Toplam sabittir.",
+    "ipucu": "Animasyonda U_C ve U_L eğrilerinin toplamının (kesikli çizgi) sabit kaldığına bak."
+  },
+  {
+    "id": "tg-motor-1",
+    "sayfa": "manyetik_kuvvet",
+    "kazanim": "11.2.4.4",
+    "soru": "Komütatör olmasaydı (halkadaki akım yönü hiç değişmeseydi) halka ne yapardı?",
+    "secenekler": [
+      "Daha hızlı dönerdi",
+      "Yarım turdan sonra tork yön değiştirir; halka salınıp dururdu",
+      "Hiç tork oluşmazdı",
+      "Yine aynı yönde sürekli dönerdi"
+    ],
+    "dogru": 1,
+    "aciklama": "Sabit akımda τ = NBIA cosφ işaret değiştirir. Halka düzlemi B'ye dik geçince tork ters yöne döner ve halka geri çekilir. Komütatör akımı tam o anda çevirerek torku hep aynı yönde tutar.",
+    "ipucu": "Tork–açı grafiğinde kesikli (komütatörsüz) eğrinin negatif bölgesine bak."
+  },
+  {
+    "id": "tg-cyc-1",
+    "sayfa": "lorentz",
+    "kazanim": "11.2.4.5",
+    "soru": "Siklotronda parçacık hızlandıkça her yarım çemberi tamamlama süresi nasıl değişir?",
+    "secenekler": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "dogru": 2,
+    "aciklama": "Yarıçap r = mv/(qB) hızla büyür ama yol da orantılı uzar: yarım dönüş süresi π m/(qB) hızdan bağımsızdır. Bu yüzden aralıktaki alan sabit frekansla değişebilir.",
+    "ipucu": "Animasyonda her yarım çemberin aynı sayıda karede çizildiğini say."
+  },
+  {
+    "id": "tg-rl-1",
+    "sayfa": "faraday_lenz",
+    "kazanim": "11.2.4.9",
+    "soru": "Bobinli koldaki ampul, anahtar kapanınca nasıl yanar?",
+    "secenekler": [
+      "Hemen tam parlaklıkla",
+      "Yavaş yavaş parlayarak",
+      "Hiç yanmaz",
+      "Önce parlar sonra söner"
+    ],
+    "dogru": 1,
+    "aciklama": "Akım artarken bobinde ε = −L dI/dt oluşur ve artışa karşı koyar. Akım I = (V/R)(1 − e^{−t/τ}) ile yükselir, τ = L/R. Sonunda iki ampul de eşit parlar.",
+    "ipucu": "İki ampulün parlaklık eğrilerini τ çizgisiyle karşılaştır."
+  },
+  {
+    "id": "tg-comp-1",
+    "sayfa": "manyetizma",
+    "kazanim": "10.1.4.2",
+    "soru": "Pusulanın yanındaki telde akım aniden açılırsa iğne nasıl hareket eder?",
+    "secenekler": [
+      "Doğrudan denge açısına gidip durur",
+      "Denge açısı etrafında sönümlü salınır",
+      "Sürekli döner",
+      "Hiç hareket etmez"
+    ],
+    "dogru": 1,
+    "aciklama": "İğnenin eylemsizliği vardır; denge konumunu aşıp geri döner ve sürtünme/sönüm nedeniyle genliği e^{−ζωt} ile azalır. Akım artınca bileşke alan büyür, salınım hızlanır.",
+    "ipucu": "Sönüm oranını küçültüp eğrinin zarfına bak."
+  },
+  {
+    "id": "tg-fuse-1",
+    "sayfa": "guc_guvenlik",
+    "kazanim": "10.1.2.4",
+    "soru": "Anma akımı 10 A olan (ısıl zaman sabiti 2 s) sigortadan 20 A geçerse yaklaşık ne kadar sürede atar?",
+    "secenekler": [
+      "Hemen (0 s)",
+      "Yaklaşık 0,6 s",
+      "Yaklaşık 2 s",
+      "Hiç atmaz"
+    ],
+    "dogru": 1,
+    "aciklama": "t = τ ln(I²/(I² − I_n²)) = 2 ln(400/300) ≈ 0,58 s. Akım ne kadar büyükse tel o kadar çabuk erir; I ≤ I_n ise hiç atmaz.",
+    "ipucu": "Akımı artırınca erime süresinin kısaldığını izle."
+  },
+  {
+    "id": "tg-hall-1",
+    "sayfa": "manyetik_kuvvet",
+    "kazanim": "11.2.4.3",
+    "soru": "Hall geriliminin işareti neyi gösterir?",
+    "secenekler": [
+      "Akımın büyüklüğünü",
+      "Yük taşıyıcıların işaretini (elektron mu boşluk mu)",
+      "Malzemenin rengini",
+      "Hiçbir şeyi"
+    ],
+    "dogru": 1,
+    "aciklama": "V_H = IB/(nqt): q işaretlidir. Elektronlar ve boşluklar aynı yöne sapar ama kenarda biriken yükün işareti zıttır; bu yüzden V_H'nin işareti taşıyıcı türünü verir.",
+    "ipucu": "Elektron ve boşluk seçeneklerinde V_H'nin işaretini karşılaştır."
+  },
+  {
+    "id": "tg-crt-1",
+    "sayfa": "duzgun_alan_siga",
+    "kazanim": "11.2.3.3",
+    "soru": "Katot ışınlı tüpte sapma levhası gerilimi 2 katına çıkarılırsa ekrandaki sapma nasıl değişir?",
+    "secenekler": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "dogru": 2,
+    "aciklama": "Sapma y = Vℓ(ℓ/2 + L)/(2dV_h) levha gerilimiyle doğru orantılıdır; osiloskop bu doğrusallık sayesinde gerilimi konuma çevirir.",
+    "ipucu": "Gerilim genliğini ikiye katla ve ekrandaki şeklin boyutuna bak."
+  },
+  {
+    "id": "tg-bat-1",
+    "sayfa": "ohm_devreler",
+    "kazanim": "10.1.2.2",
+    "soru": "Yük direnci küçüldükçe pilin uç gerilimi nasıl değişir?",
+    "secenekler": [
+      "Artar",
+      "Değişmez",
+      "Azalır",
+      "Önce artar sonra azalır"
+    ],
+    "dogru": 2,
+    "aciklama": "Akım büyür, iç dirençteki düşüm I·r artar ve uç gerilimi V = ε − I·r azalır. Yüke aktarılan güç R = r olduğunda en büyüktür.",
+    "ipucu": "V–I doğrusunun eğiminin −r olduğuna bak."
+  },
+  {
+    "id": "tg-eddyd-1",
+    "sayfa": "faraday_lenz",
+    "kazanim": "11.2.4.7",
+    "soru": "Yarıklı disk, tam diske göre neden daha az frenlenir?",
+    "secenekler": [
+      "Daha hafif olduğu için",
+      "Girdap akımı yolları kesildiği için",
+      "Mıknatıs zayıfladığı için",
+      "Sürtünme azaldığı için"
+    ],
+    "dogru": 1,
+    "aciklama": "Yarıklar girdap akımının kapalı döngülerini böler; akım zayıflar ve frenleme kuvveti (∝ akım) küçülür. Lenz yasası: akım ne kadar büyükse karşı koyma o kadar güçlüdür.",
+    "ipucu": "İki diskte kırmızı girdap halkalarının kalınlığını karşılaştır."
+  },
+  {
+    "id": "tg-diel-1",
+    "sayfa": "duzgun_alan_siga",
+    "kazanim": "11.2.3.5",
+    "soru": "Pili çıkarılmış, yüklü bir sığaca dielektrik levha sokulursa levhalar arası gerilim nasıl değişir?",
+    "secenekler": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Sıfır olur"
+    ],
+    "dogru": 1,
+    "aciklama": "Pil yokken Q sabittir; C, ε_r kat artar ve V = Q/C azalır. Pil bağlı olsaydı V sabit kalır, Q artardı.",
+    "ipucu": "Pil bağlı ve çıkarılmış durumlarda V ve Q çubuklarını karşılaştır."
+  },
+  {
+    "id": "tg-fil-1",
+    "sayfa": "manyetizma",
+    "kazanim": "10.1.3.1",
+    "soru": "Aynı kutuplar karşı karşıya getirilen iki mıknatısın arasındaki demir tozu deseni nasıl görünür?",
+    "secenekler": [
+      "Alan çizgileri birbirine uzanır",
+      "Çizgiler birbirinden kaçar; ortada çizgisiz bir bölge kalır",
+      "Düz paralel çizgiler oluşur",
+      "Hiç desen oluşmaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı kutuplar alan çizgilerini iter; orta noktada iki alan birbirini götürür (B ≈ 0) ve toz dizilmez. Zıt kutuplarda çizgiler köprü kurar.",
+    "ipucu": "Zıt ve aynı kutup seçeneklerinde orta bölgeyi karşılaştır."
+  }
+]

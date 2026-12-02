@@ -1,0 +1,911 @@
+[
+  {
+    "id": "sc-sarj-kablosu",
+    "sayfa": "akim_direnc",
+    "kazanim": [
+      "10.1.1.1",
+      "10.1.1.2"
+    ],
+    "baslik": "İnce şarj kablosu neden ısınır?",
+    "ikon": "📱",
+    "seviye": "orta",
+    "hikaye": "Telefonunu 2 A ile şarj ediyorsun. Kablonun içindeki bakır iletkenin çapı çok ince (0,3 mm) ve kablo 1,5 m uzunluğunda. Akım gidiş ve dönüş olmak üzere iki iletkenden geçtiği için akımın aldığı toplam yol uzunluğun iki katıdır. Şarj kaynağının çıkışı 5 V.",
+    "degiskenler": {
+      "rho": 1.68e-08,
+      "L": 1.5,
+      "d": 0.0003,
+      "I": 2.0,
+      "V0": 5.0
+    },
+    "veriler": [
+      "Bakır özdirenci ρ = 1,68·10⁻⁸ Ω·m",
+      "Kablo boyu ℓ = 1,5 m (toplam yol 2ℓ)",
+      "İletken çapı d = 0,3 mm",
+      "Şarj akımı I = 2 A",
+      "Kaynak gerilimi 5 V"
+    ],
+    "sorular": [
+      {
+        "soru": "Kablonun (gidiş + dönüş) toplam direnci kaç Ω'dur?",
+        "birim": "Ω",
+        "formul": "cr.wire_resistance(rho, 2*L, cr.area_from_diameter(d))",
+        "cevap": 0.713014,
+        "tolerans": 0.03,
+        "cozum": "A = πd²/4, R = ρ·(2ℓ)/A = 0,713 Ω.",
+        "ipucu": "Önce kesit alanını m² cinsinden bul."
+      },
+      {
+        "soru": "Kablo üzerinde düşen gerilim kaç V'tur?",
+        "birim": "V",
+        "formul": "ohm.voltage(I, cr.wire_resistance(rho, 2*L, cr.area_from_diameter(d)))",
+        "cevap": 1.42603,
+        "tolerans": 0.03,
+        "cozum": "V = I·R = 2 · R = 1,426 V.",
+        "ipucu": "Ohm Yasası: V = I·R."
+      },
+      {
+        "soru": "Telefona ulaşan gerilim kaç V'tur?",
+        "birim": "V",
+        "formul": "V0 - ohm.voltage(I, cr.wire_resistance(rho, 2*L, cr.area_from_diameter(d)))",
+        "cevap": 3.57397,
+        "tolerans": 0.03,
+        "cozum": "5 V − kablodaki düşüm = 3,574 V. İnce kablo gerilimi düşürür, şarj yavaşlar.",
+        "ipucu": "Kaynak gerilimi − kablodaki düşüm."
+      },
+      {
+        "soru": "Kabloda ısıya dönüşen güç kaç W'tır?",
+        "birim": "W",
+        "formul": "pe.power_from_current(I, cr.wire_resistance(rho, 2*L, cr.area_from_diameter(d)))",
+        "cevap": 2.85206,
+        "tolerans": 0.03,
+        "cozum": "P = I²R = 2,852 W. Bu enerji kabloyu ısıtır; kalın kablo R'yi (ve ısıyı) azaltır.",
+        "ipucu": "P = I²·R."
+      }
+    ]
+  },
+  {
+    "id": "sc-el-feneri",
+    "sayfa": "ohm_devreler",
+    "kazanim": [
+      "10.1.2.1",
+      "10.1.2.2"
+    ],
+    "baslik": "El fenerinde pilin iç direnci",
+    "ikon": "🔦",
+    "seviye": "orta",
+    "hikaye": "4 adet AA pil seri bağlanarak 4 Ω'luk bir el feneri ampulünü çalıştırıyor. Her pilin EMK'sı 1,5 V ve iç direnci 0,25 Ω'dur.",
+    "degiskenler": {
+      "emf": 1.5,
+      "r": 0.25,
+      "n": 4,
+      "R": 4.0
+    },
+    "veriler": [
+      "Pil sayısı n = 4 (seri)",
+      "Her pil: ε = 1,5 V, r = 0,25 Ω",
+      "Ampul direnci R = 4 Ω"
+    ],
+    "sorular": [
+      {
+        "soru": "Devreden geçen akım kaç A'dir?",
+        "birim": "A",
+        "formul": "sp.circuit_current(*sp.series_cells(emf, r, n), R)",
+        "cevap": 1.2,
+        "tolerans": 0.03,
+        "cozum": "Seride ε_top = 6 V, r_top = 1 Ω. I = ε/(R + r) = 6/5 = 1,2 A.",
+        "ipucu": "Önce seri pillerin toplam EMK ve iç direncini bul."
+      },
+      {
+        "soru": "Ampulün uçlarındaki gerilim kaç V'tur?",
+        "birim": "V",
+        "formul": "ohm.voltage(sp.circuit_current(*sp.series_cells(emf, r, n), R), R)",
+        "cevap": 4.8,
+        "tolerans": 0.03,
+        "cozum": "V = I·R = 4,8 V (EMK'dan düşük, çünkü iç dirençte gerilim düşer).",
+        "ipucu": "V = I·R."
+      },
+      {
+        "soru": "Pillerin içinde ısıya dönüşen güç kaç W'tır?",
+        "birim": "W",
+        "formul": "pe.power_from_current(sp.circuit_current(*sp.series_cells(emf, r, n), R), n*r)",
+        "cevap": 1.44,
+        "tolerans": 0.03,
+        "cozum": "P = I²·r_top = 1,44 W; pil kullanırken ısınır.",
+        "ipucu": "P = I²·r (r: toplam iç direnç)."
+      }
+    ]
+  },
+  {
+    "id": "sc-ev-sarj",
+    "sayfa": "guc_guvenlik",
+    "kazanim": [
+      "10.1.2.3"
+    ],
+    "baslik": "Elektrikli aracı gece şarj etmek",
+    "ikon": "🚗",
+    "seviye": "orta",
+    "hikaye": "Evinde 3,7 kW'lık bir duvar tipi şarj cihazıyla elektrikli aracını 8 saat şarj ediyorsun. Elektriğin birim fiyatı bu örnekte 3 ₺/kWh kabul edilmiştir (gerçek tarife farklı olabilir). Şebeke gerilimini 220 V al.",
+    "degiskenler": {
+      "P": 3700.0,
+      "t": 8.0,
+      "price": 3.0
+    },
+    "veriler": [
+      "Şarj gücü P = 3700 W",
+      "Süre t = 8 saat",
+      "Birim fiyat 3 ₺/kWh (örnek)",
+      "Gerilim 220 V"
+    ],
+    "sorular": [
+      {
+        "soru": "Bir gecede çekilen enerji kaç kWh'tır?",
+        "birim": "kWh",
+        "formul": "pe.kilowatt_hours(P, t)",
+        "cevap": 29.6,
+        "tolerans": 0.03,
+        "cozum": "E = P·t = 3,7 kW · 8 h = 29,6 kWh.",
+        "ipucu": "W cinsinden gücü kW'a çevir."
+      },
+      {
+        "soru": "Bu şarjın maliyeti kaç ₺'dir?",
+        "birim": "₺",
+        "formul": "pe.energy_cost(pe.kilowatt_hours(P, t), price)",
+        "cevap": 88.8,
+        "tolerans": 0.03,
+        "cozum": "Maliyet = kWh × fiyat = 88,8 ₺.",
+        "ipucu": "Enerji × birim fiyat."
+      },
+      {
+        "soru": "Cihazın şebekeden çektiği akım kaç A'dir?",
+        "birim": "A",
+        "formul": "sf.total_current([P])",
+        "cevap": 16.8182,
+        "tolerans": 0.03,
+        "cozum": "I = P/V = 3700/220 = 16,82 A. Bu değer 16 A'lik bir sigortayı aşar; bu yüzden böyle cihazlar özel hatla bağlanır.",
+        "ipucu": "I = P/V."
+      }
+    ]
+  },
+  {
+    "id": "sc-mutfak-sigorta",
+    "sayfa": "guc_guvenlik",
+    "kazanim": [
+      "10.1.2.4",
+      "10.1.2.3"
+    ],
+    "baslik": "Mutfakta sigorta neden atar?",
+    "ikon": "🍳",
+    "seviye": "orta",
+    "hikaye": "Aynı prizden uzatma kablosuyla ütü (2000 W), su ısıtıcı (1800 W) ve fırın (2200 W) aynı anda çalıştırılıyor. Hattın sigortası 16 A'dir, şebeke gerilimi 220 V'tur.",
+    "degiskenler": {
+      "P1": 2000.0,
+      "P2": 1800.0,
+      "P3": 2200.0,
+      "fuse": 16.0
+    },
+    "veriler": [
+      "Ütü 2000 W, su ısıtıcı 1800 W, fırın 2200 W",
+      "Sigorta 16 A",
+      "Gerilim 220 V"
+    ],
+    "sorular": [
+      {
+        "soru": "Toplam akım kaç A'dir?",
+        "birim": "A",
+        "formul": "sf.total_current([P1, P2, P3])",
+        "cevap": 27.2727,
+        "tolerans": 0.03,
+        "cozum": "Paralel bağlı cihazların akımları toplanır: I = ΣP/V = 6000/220 = 27,27 A.",
+        "ipucu": "Toplam gücü gerilime böl."
+      },
+      {
+        "soru": "Toplam akım sigorta değerini kaç A aşıyor?",
+        "birim": "A",
+        "formul": "sf.total_current([P1, P2, P3]) - fuse",
+        "cevap": 11.2727,
+        "tolerans": 0.03,
+        "cozum": "Aşım = toplam akım − 16 A = 11,27 A ⇒ sigorta atar.",
+        "ipucu": "Toplam akımdan sigorta değerini çıkar."
+      },
+      {
+        "soru": "Sigorta atmadan çalıştırılabilecek en büyük toplam güç kaç W'tır?",
+        "birim": "W",
+        "formul": "fuse*220",
+        "cevap": 3520.0,
+        "tolerans": 0.03,
+        "cozum": "P_maks = V·I_sigorta = 220 · 16 = 3520 W.",
+        "ipucu": "P = V·I."
+      }
+    ]
+  },
+  {
+    "id": "sc-yuksek-gerilim-pusula",
+    "sayfa": "manyetizma",
+    "kazanim": [
+      "10.1.4.1",
+      "10.1.4.2"
+    ],
+    "baslik": "Yüksek gerilim hattının altında pusula",
+    "ikon": "🧭",
+    "seviye": "orta",
+    "hikaye": "Kuzey–güney doğrultusunda uzanan bir enerji hattı 500 A taşıyor. Hattın tam altında, 10 m aşağıda bir yürüyüşçü pusula tutuyor. Bu noktada hattın alanı doğu–batı doğrultusundadır. Dünya'nın toplam alanını 50 µT, eğim açısını 57° al.",
+    "degiskenler": {
+      "I": 500.0,
+      "dist": 10.0,
+      "incl": 57.0
+    },
+    "veriler": [
+      "Hat akımı I = 500 A",
+      "Pusula hattın 10 m altında",
+      "Dünya alanı 50 µT, eğim 57°"
+    ],
+    "sorular": [
+      {
+        "soru": "Hattın pusula yerindeki manyetik alanı kaç µT'dır?",
+        "birim": "µT",
+        "formul": "wf.field_magnitude(I, dist)*1e6",
+        "cevap": 10.0,
+        "tolerans": 0.03,
+        "cozum": "B = μ₀I/(2πr) = 10 µT.",
+        "ipucu": "B = μ₀I/(2πr)."
+      },
+      {
+        "soru": "Dünya alanının yatay bileşeni kaç µT'dır?",
+        "birim": "µT",
+        "formul": "eh.horizontal_component(B_EARTH, incl)*1e6",
+        "cevap": 27.232,
+        "tolerans": 0.03,
+        "cozum": "B_yatay = B·cos57° = 27,23 µT.",
+        "ipucu": "Yatay bileşen: B·cos(eğim)."
+      },
+      {
+        "soru": "Pusula ibresi kuzeyden kaç derece sapar?",
+        "birim": "°",
+        "formul": "eh.compass_deflection_deg(wf.field_magnitude(I, dist), eh.horizontal_component(B_EARTH, incl))",
+        "cevap": 20.164,
+        "tolerans": 0.03,
+        "cozum": "tanθ = B_tel/B_yatay ⇒ θ = 20,16°. Yüksek akımlı hatların altında pusula yanıltır.",
+        "ipucu": "tanθ = B_tel / B_yatay."
+      }
+    ]
+  },
+  {
+    "id": "sc-balon-sac",
+    "sayfa": "elektrik_kuvvet",
+    "kazanim": [
+      "11.2.1.1",
+      "11.2.1.2"
+    ],
+    "baslik": "Saça sürtülen balonlar",
+    "ikon": "🎈",
+    "seviye": "orta",
+    "hikaye": "Saça sürtülen iki özdeş balon 15 nC yüklenir (aynı işaret). İkisi 2 cm arayla tutuluyor. Her balonun kütlesi 0,5 g'dır. (k = 9·10⁹ N·m²/C², g = 9,81 m/s²)",
+    "degiskenler": {
+      "q": 1.5e-08,
+      "r": 0.02,
+      "m": 0.0005
+    },
+    "veriler": [
+      "Her balonun yükü 15 nC",
+      "Aralık r = 2 cm",
+      "Balon kütlesi 0,5 g"
+    ],
+    "sorular": [
+      {
+        "soru": "Balonlar arasındaki elektriksel kuvvet kaç mN'dur?",
+        "birim": "mN",
+        "formul": "ef.coulomb_force(q, q, r)*1e3",
+        "cevap": 5.0555,
+        "tolerans": 0.03,
+        "cozum": "F = kq²/r² = 5,055 mN (itme).",
+        "ipucu": "Coulomb yasası."
+      },
+      {
+        "soru": "Bir balonun ağırlığı kaç mN'dur?",
+        "birim": "mN",
+        "formul": "m*G*1e3",
+        "cevap": 4.905,
+        "tolerans": 0.03,
+        "cozum": "W = mg = 4,905 mN.",
+        "ipucu": "W = m·g."
+      },
+      {
+        "soru": "Elektriksel kuvvet ağırlığın kaç katıdır?",
+        "birim": "kat",
+        "formul": "ef.coulomb_force(q, q, r)/(m*G)",
+        "cevap": 1.03068,
+        "tolerans": 0.03,
+        "cozum": "F/W = 1,031: elektriksel itme balonun ağırlığıyla yarışır; bu yüzden balonlar havada birbirini iter.",
+        "ipucu": "Kuvvetleri oranla."
+      }
+    ]
+  },
+  {
+    "id": "sc-kivilcim",
+    "sayfa": "potansiyel",
+    "kazanim": [
+      "11.2.2.2",
+      "11.2.2.1"
+    ],
+    "baslik": "Kapı koluna dokunurken çıkan kıvılcım",
+    "ikon": "⚡",
+    "seviye": "orta",
+    "hikaye": "Halıda yürüdükten sonra elin kapı koluna 2 mm yaklaşınca kıvılcım çıkıyor. Havada kıvılcım, elektrik alan yaklaşık 3·10⁶ V/m'ye ulaşınca oluşur. Boşalan yükü 0,1 µC kabul et.",
+    "degiskenler": {
+      "E_air": 3000000.0,
+      "gap": 0.002,
+      "q": 1e-07
+    },
+    "veriler": [
+      "Hava için kritik alan 3·10⁶ V/m",
+      "Boşluk 2 mm",
+      "Boşalan yük 0,1 µC"
+    ],
+    "sorular": [
+      {
+        "soru": "Kıvılcımın başladığı potansiyel farkı kaç kV'tur?",
+        "birim": "kV",
+        "formul": "uf.potential_difference(E_air, gap)/1e3",
+        "cevap": 6.0,
+        "tolerans": 0.03,
+        "cozum": "V = E·d = 6 kV.",
+        "ipucu": "V = E·d."
+      },
+      {
+        "soru": "Bu potansiyel farkında 0,1 µC'luk yükün enerjisi kaç mJ'dür?",
+        "birim": "mJ",
+        "formul": "q*uf.potential_difference(E_air, gap)*1e3",
+        "cevap": 0.6,
+        "tolerans": 0.03,
+        "cozum": "W = qV = 0,6 mJ: küçük enerji olduğu için zararsızdır.",
+        "ipucu": "W = q·V."
+      },
+      {
+        "soru": "Boşluk 1 mm olsaydı kıvılcım kaç kV'ta başlardı?",
+        "birim": "kV",
+        "formul": "uf.potential_difference(E_air, 1e-3)/1e3",
+        "cevap": 3.0,
+        "tolerans": 0.03,
+        "cozum": "V = E·d = 3 kV; boşluk küçüldükçe gereken gerilim azalır.",
+        "ipucu": "Aralığı 1 mm yap."
+      }
+    ]
+  },
+  {
+    "id": "sc-defibrilator",
+    "sayfa": "duzgun_alan_siga",
+    "kazanim": [
+      "11.2.3.4",
+      "11.2.3.6"
+    ],
+    "baslik": "Defibrilatör neden sığaç kullanır?",
+    "ikon": "❤️",
+    "seviye": "orta",
+    "hikaye": "Basitleştirilmiş bir defibrilatör modeli: 100 µF'lık sığaç 2500 V'a yüklenir ve hastanın vücudu üzerinden (yaklaşık 50 Ω) boşalır. Değerler yalnızca öğretim amaçlıdır.",
+    "degiskenler": {
+      "C": 0.0001,
+      "V": 2500.0,
+      "R": 50.0
+    },
+    "veriler": [
+      "Sığa C = 100 µF",
+      "Gerilim V = 2500 V",
+      "Vücut direnci R = 50 Ω"
+    ],
+    "sorular": [
+      {
+        "soru": "Sığaçta depolanan yük kaç C'tur?",
+        "birim": "C",
+        "formul": "cap.charge(C, V)",
+        "cevap": 0.25,
+        "tolerans": 0.03,
+        "cozum": "Q = CV = 0,25 C.",
+        "ipucu": "Q = C·V."
+      },
+      {
+        "soru": "Sığaçta depolanan enerji kaç J'dür?",
+        "birim": "J",
+        "formul": "cap.stored_energy(C, V)",
+        "cevap": 312.5,
+        "tolerans": 0.03,
+        "cozum": "U = ½CV² = 312,5 J.",
+        "ipucu": "U = ½ C V²."
+      },
+      {
+        "soru": "Boşalma devresinin zaman sabiti kaç ms'dir?",
+        "birim": "ms",
+        "formul": "rc.time_constant(R, C)*1e3",
+        "cevap": 5.0,
+        "tolerans": 0.03,
+        "cozum": "τ = RC = 50 · 100·10⁻⁶ = 5 ms. Enerji milisaniyeler içinde boşalır.",
+        "ipucu": "τ = R·C."
+      }
+    ]
+  },
+  {
+    "id": "sc-role-bobini",
+    "sayfa": "manyetik_alan",
+    "kazanim": [
+      "11.2.4.1",
+      "11.2.4.2"
+    ],
+    "baslik": "Röle bobini",
+    "ikon": "🔔",
+    "seviye": "orta",
+    "hikaye": "Kapı zili rölesindeki bobin 800 sarımdır ve 4 cm uzunluğundadır. Bobinden 0,5 A akım geçmektedir. Bobini uzun solenoid kabul et.",
+    "degiskenler": {
+      "N": 800.0,
+      "ell": 0.04,
+      "I": 0.5
+    },
+    "veriler": [
+      "Sarım sayısı N = 800",
+      "Boy ℓ = 4 cm",
+      "Akım I = 0,5 A"
+    ],
+    "sorular": [
+      {
+        "soru": "Sarım yoğunluğu kaç sarım/m'dir?",
+        "birim": "sarım/m",
+        "formul": "wls.turns_per_meter(N, ell)",
+        "cevap": 20000.0,
+        "tolerans": 0.03,
+        "cozum": "n = N/ℓ = 800/0,04 = 2e+04 sarım/m.",
+        "ipucu": "n = N/ℓ."
+      },
+      {
+        "soru": "Bobinin içindeki manyetik alan kaç mT'dır?",
+        "birim": "mT",
+        "formul": "wls.solenoid_field(I, wls.turns_per_meter(N, ell))*1e3",
+        "cevap": 12.5664,
+        "tolerans": 0.03,
+        "cozum": "B = μ₀nI = 12,57 mT.",
+        "ipucu": "B = μ₀·n·I."
+      },
+      {
+        "soru": "Akım 1 A olursa alan kaç mT olur?",
+        "birim": "mT",
+        "formul": "wls.solenoid_field(1.0, wls.turns_per_meter(N, ell))*1e3",
+        "cevap": 25.1327,
+        "tolerans": 0.03,
+        "cozum": "B akımla doğru orantılıdır: 25,13 mT.",
+        "ipucu": "B ∝ I."
+      }
+    ]
+  },
+  {
+    "id": "sc-hoparlor-motor",
+    "sayfa": "manyetik_kuvvet",
+    "kazanim": [
+      "11.2.4.3",
+      "11.2.4.4"
+    ],
+    "baslik": "Hoparlör, motor ve elektrik tesisatı",
+    "ikon": "🔊",
+    "seviye": "orta",
+    "hikaye": "(1) Bir hoparlör bobininin mıknatıs alanında kalan toplam tel boyu 3 m, alan B = 0,8 T ve akım 1,5 A'dir (tel alana dik). (2) Bir DC motorun bobini 200 sarım, alanı 20 cm², B = 0,2 T ve akımı 2 A'dir; halka düzlemi alana paralel. (3) Evdeki iki paralel iletkenden zıt yönlü 20 A geçiyor ve aralarında 1 cm var.",
+    "degiskenler": {
+      "B": 0.8,
+      "Ltel": 3.0,
+      "I": 1.5,
+      "N": 200.0,
+      "Bm": 0.2,
+      "Im": 2.0,
+      "A": 0.002,
+      "Iw": 20.0,
+      "d": 0.01
+    },
+    "veriler": [
+      "Hoparlör: B = 0,8 T, ℓ = 3 m, I = 1,5 A",
+      "Motor: N = 200, B = 0,2 T, I = 2 A, A = 20 cm²",
+      "Teller: 20 A, d = 1 cm"
+    ],
+    "sorular": [
+      {
+        "soru": "Hoparlör bobinine etkiyen kuvvet kaç N'dur?",
+        "birim": "N",
+        "formul": "mf.force_on_wire(B, I, Ltel, 90)",
+        "cevap": 3.6,
+        "tolerans": 0.03,
+        "cozum": "F = BIℓ = 0,8 · 1,5 · 3 = 3,6 N.",
+        "ipucu": "F = B·I·ℓ."
+      },
+      {
+        "soru": "Motor bobinine etkiyen en büyük tork kaç N·m'dir?",
+        "birim": "N·m",
+        "formul": "tq.loop_torque(N, Bm, Im, A, 90)",
+        "cevap": 0.16,
+        "tolerans": 0.03,
+        "cozum": "τ = NBIA = 0,16 N·m.",
+        "ipucu": "Düzlem alana paralelken normal ile B arası 90°."
+      },
+      {
+        "soru": "Paralel iki iletken arasında 1 m başına kuvvet kaç mN'dur?",
+        "birim": "mN/m",
+        "formul": "mf.force_between_parallel_wires(Iw, Iw, d, 1.0)*1e3",
+        "cevap": 8.0,
+        "tolerans": 0.03,
+        "cozum": "F/ℓ = μ₀I²/(2πd) = 8 mN/m (zıt yönlü: iter).",
+        "ipucu": "F/ℓ = μ₀I₁I₂/(2πd)."
+      }
+    ]
+  },
+  {
+    "id": "sc-kutup-isiklari",
+    "sayfa": "lorentz",
+    "kazanim": [
+      "11.2.4.5"
+    ],
+    "baslik": "Kutup ışıklarını yaratan parçacıklar",
+    "ikon": "🌌",
+    "seviye": "orta",
+    "hikaye": "Güneşten gelen bir proton, Dünya'nın manyetik alan çizgilerine dik doğrultuda 10⁶ m/s hızla giriyor. Alanı düzgün ve 50 µT kabul et (gerçek alan düzgün değildir).",
+    "degiskenler": {
+      "v": 1000000.0,
+      "B": 5e-05
+    },
+    "veriler": [
+      "Proton hızı 10⁶ m/s (alana dik)",
+      "B = 50 µT"
+    ],
+    "sorular": [
+      {
+        "soru": "Protonun yörünge yarıçapı kaç m'dir?",
+        "birim": "m",
+        "formul": "lz.cyclotron_radius(M_PROTON, v, E_CHARGE, B)",
+        "cevap": 208.794,
+        "tolerans": 0.03,
+        "cozum": "r = mv/(eB) = 208,8 m.",
+        "ipucu": "r = m·v/(q·B)."
+      },
+      {
+        "soru": "Bir tam dönüşün periyodu kaç ms'dir?",
+        "birim": "ms",
+        "formul": "lz.cyclotron_period(M_PROTON, E_CHARGE, B)*1e3",
+        "cevap": 1.31189,
+        "tolerans": 0.03,
+        "cozum": "T = 2πm/(eB) = 1,312 ms.",
+        "ipucu": "T hıza bağlı değildir."
+      },
+      {
+        "soru": "Hız 2·10⁶ m/s olsaydı yarıçap kaç m olurdu?",
+        "birim": "m",
+        "formul": "lz.cyclotron_radius(M_PROTON, 2*v, E_CHARGE, B)",
+        "cevap": 417.587,
+        "tolerans": 0.03,
+        "cozum": "r hızla orantılıdır ⇒ 417,6 m.",
+        "ipucu": "r ∝ v."
+      }
+    ]
+  },
+  {
+    "id": "sc-kutle-spektrometresi",
+    "sayfa": "lorentz",
+    "kazanim": [
+      "11.2.4.10",
+      "11.2.4.5"
+    ],
+    "baslik": "Kütle spektrometresi: iyonları ayırmak",
+    "ikon": "🔬",
+    "seviye": "orta",
+    "hikaye": "Tek yüklü karbon iyonları (12 u ve 14 u) 2000 V ile durgun halden hızlandırılıp B = 0,5 T'lık düzgün alana dik girerler ve yarım çember çizerek dedektöre çarparlar. 1 u = 1,6605·10⁻²⁷ kg.",
+    "degiskenler": {
+      "V": 2000.0,
+      "B": 0.5,
+      "m1": 1.9926468799199998e-26,
+      "m2": 2.32475469324e-26
+    },
+    "veriler": [
+      "İyonlar: +e yüklü, 12 u ve 14 u",
+      "Hızlandırma gerilimi 2000 V",
+      "B = 0,5 T"
+    ],
+    "sorular": [
+      {
+        "soru": "12 u'luk iyonun yarıçapı kaç cm'dir?",
+        "birim": "cm",
+        "formul": "lz.mass_spectrometer_radius(m1, E_CHARGE, V, B)*100",
+        "cevap": 4.46087,
+        "tolerans": 0.03,
+        "cozum": "r = (1/B)√(2mV/q) = 4,461 cm.",
+        "ipucu": "Önce v = √(2qV/m)."
+      },
+      {
+        "soru": "14 u'luk iyonun yarıçapı kaç cm'dir?",
+        "birim": "cm",
+        "formul": "lz.mass_spectrometer_radius(m2, E_CHARGE, V, B)*100",
+        "cevap": 4.81829,
+        "tolerans": 0.03,
+        "cozum": "r ∝ √m olduğundan daha büyüktür: 4,818 cm.",
+        "ipucu": "r ∝ √m."
+      },
+      {
+        "soru": "İki iyonun dedektördeki çarpma noktaları arası mesafe kaç cm'dir? (çarpma noktası 2r uzaklıktadır)",
+        "birim": "cm",
+        "formul": "2*(lz.mass_spectrometer_radius(m2, E_CHARGE, V, B)-lz.mass_spectrometer_radius(m1, E_CHARGE, V, B))*100",
+        "cevap": 0.714841,
+        "tolerans": 0.03,
+        "cozum": "Fark = 2(r₂ − r₁) = 0,7148 cm.",
+        "ipucu": "Her iyon girişten 2r uzağa çarpar."
+      }
+    ]
+  },
+  {
+    "id": "sc-bisiklet-dinamosu",
+    "sayfa": "faraday_lenz",
+    "kazanim": [
+      "11.2.4.11",
+      "11.2.4.6"
+    ],
+    "baslik": "Bisiklet dinamosu",
+    "ikon": "🚲",
+    "seviye": "orta",
+    "hikaye": "Dinamodaki 200 sarımlı bobinin alanı 4 cm²'dir ve B = 0,1 T'lık alanda 20 Hz ile döner (tekerlek hızlı dönerken).",
+    "degiskenler": {
+      "N": 200.0,
+      "B": 0.1,
+      "A": 0.0004,
+      "f": 20.0
+    },
+    "veriler": [
+      "N = 200",
+      "A = 4 cm²",
+      "B = 0,1 T",
+      "Dönme frekansı 20 Hz"
+    ],
+    "sorular": [
+      {
+        "soru": "Açısal hız ω kaç rad/s'dir?",
+        "birim": "rad/s",
+        "formul": "ac.angular_frequency(f)",
+        "cevap": 125.664,
+        "tolerans": 0.03,
+        "cozum": "ω = 2πf = 125,7 rad/s.",
+        "ipucu": "ω = 2πf."
+      },
+      {
+        "soru": "Tek bir sarımdan geçen en büyük akı kaç µWb'dir?",
+        "birim": "µWb",
+        "formul": "B*A*1e6",
+        "cevap": 40.0,
+        "tolerans": 0.03,
+        "cozum": "Φ_maks = BA = 40 µWb.",
+        "ipucu": "Φ = B·A·cosθ'nın en büyüğü."
+      },
+      {
+        "soru": "Dinamonun ürettiği en büyük EMK kaç V'tur?",
+        "birim": "V",
+        "formul": "em.generator_peak_emf(N, B, A, ac.angular_frequency(f))",
+        "cevap": 1.00531,
+        "tolerans": 0.03,
+        "cozum": "ε_maks = NBAω = 1,005 V. Tekerlek hızlandıkça ω ve EMK artar, lamba daha parlak yanar.",
+        "ipucu": "ε_maks = N·B·A·ω."
+      }
+    ]
+  },
+  {
+    "id": "sc-kablosuz-sarj",
+    "sayfa": "faraday_lenz",
+    "kazanim": [
+      "11.2.4.8",
+      "11.2.4.9"
+    ],
+    "baslik": "Kablosuz şarj nasıl çalışır?",
+    "ikon": "🔋",
+    "seviye": "orta",
+    "hikaye": "Şarj tabanındaki bobin akımı hızla değiştirir; telefondaki 30 sarımlı alıcı bobinden geçen akı 20 µs içinde 2 µWb değişir. Taban bobininin öz-indüksiyon katsayısı 5 µH'dir ve akımı 10 µs'de 1 A değişir.",
+    "degiskenler": {
+      "N2": 30.0,
+      "dPhi": 2e-06,
+      "dt": 2e-05,
+      "L1": 5e-06,
+      "dI": 1.0,
+      "dt2": 1e-05
+    },
+    "veriler": [
+      "Alıcı: N = 30, ΔΦ = 2 µWb, Δt = 20 µs",
+      "Taban: L = 5 µH, ΔI = 1 A, Δt = 10 µs"
+    ],
+    "sorular": [
+      {
+        "soru": "Alıcı bobinde indüklenen EMK'nın büyüklüğü kaç V'tur?",
+        "birim": "V",
+        "formul": "abs(fd.induced_emf(N2, dPhi, dt))",
+        "cevap": 3.0,
+        "tolerans": 0.03,
+        "cozum": "|ε| = NΔΦ/Δt = 30 · 2·10⁻⁶ / 20·10⁻⁶ = 3 V.",
+        "ipucu": "|ε| = N·ΔΦ/Δt."
+      },
+      {
+        "soru": "Telefon uzaklaşıp akı yarıya inerse EMK kaç V olur?",
+        "birim": "V",
+        "formul": "abs(fd.induced_emf(N2, dPhi/2, dt))",
+        "cevap": 1.5,
+        "tolerans": 0.03,
+        "cozum": "Akı değişimi yarıya inince EMK de yarıya iner: 1,5 V. Bu yüzden telefon tabana yakın durmalıdır.",
+        "ipucu": "EMK akı değişimiyle orantılı."
+      },
+      {
+        "soru": "Taban bobininde oluşan öz-indüksiyon EMK'sının büyüklüğü kaç V'tur?",
+        "birim": "V",
+        "formul": "abs(si.self_induced_emf(L1, dI, dt2))",
+        "cevap": 0.5,
+        "tolerans": 0.03,
+        "cozum": "|ε| = LΔI/Δt = 0,5 V.",
+        "ipucu": "|ε| = L·ΔI/Δt."
+      }
+    ]
+  },
+  {
+    "id": "sc-nakil-hatti",
+    "sayfa": "ac_transformer",
+    "kazanim": [
+      "11.2.6.1"
+    ],
+    "baslik": "Elektrik neden yüksek gerilimle taşınır?",
+    "ikon": "🏭",
+    "seviye": "orta",
+    "hikaye": "Bir santral 2 MW gücü, toplam direnci 4 Ω olan bir hatla taşıyor. Aynı gücü önce 10 kV, sonra yükseltici transformatörle 100 kV'ta gönderelim (ideal kabul et).",
+    "degiskenler": {
+      "P": 2000000.0,
+      "Rline": 4.0,
+      "V1": 10000.0,
+      "V2": 100000.0
+    },
+    "veriler": [
+      "P = 2 MW",
+      "Hat direnci 4 Ω",
+      "V₁ = 10 kV, V₂ = 100 kV"
+    ],
+    "sorular": [
+      {
+        "soru": "10 kV'ta hattan geçen akım kaç A'dir?",
+        "birim": "A",
+        "formul": "tr.line_loss(P, V1, Rline)[0]",
+        "cevap": 200.0,
+        "tolerans": 0.03,
+        "cozum": "I = P/V = 200 A.",
+        "ipucu": "I = P/V."
+      },
+      {
+        "soru": "10 kV'ta hatta kaybolan güç kaç kW'tır?",
+        "birim": "kW",
+        "formul": "tr.line_loss(P, V1, Rline)[1]/1e3",
+        "cevap": 160.0,
+        "tolerans": 0.03,
+        "cozum": "P_kayıp = I²R = 160 kW.",
+        "ipucu": "P_kayıp = I²·R."
+      },
+      {
+        "soru": "100 kV'ta hatta kaybolan güç kaç kW'tır?",
+        "birim": "kW",
+        "formul": "tr.line_loss(P, V2, Rline)[1]/1e3",
+        "cevap": 1.6,
+        "tolerans": 0.03,
+        "cozum": "Akım 10 kat azalır, kayıp 100 kat azalır: 1,6 kW.",
+        "ipucu": "Akımı yeniden hesapla."
+      },
+      {
+        "soru": "Yükseltici transformatörün N_s/N_p oranı kaçtır?",
+        "birim": "",
+        "formul": "V2/V1",
+        "cevap": 10.0,
+        "tolerans": 0.03,
+        "cozum": "N_s/N_p = V_s/V_p = 10.",
+        "ipucu": "Sarım oranı gerilim oranına eşittir."
+      }
+    ]
+  },
+  {
+    "id": "sc-sarj-adaptoru",
+    "sayfa": "ac_transformer",
+    "kazanim": [
+      "11.2.6.1",
+      "11.2.5.2"
+    ],
+    "baslik": "Telefon şarj adaptörünün içi",
+    "ikon": "🔌",
+    "seviye": "orta",
+    "hikaye": "Bir adaptör 220 V (etkin) şebekeyi 5 V'a düşürür. Birincil bobin 4400 sarımdır. Adaptör ideal kabul edilirse 10 W'lık yük besler.",
+    "degiskenler": {
+      "Vp": 220.0,
+      "Vs": 5.0,
+      "Np": 4400.0,
+      "Ps": 10.0
+    },
+    "veriler": [
+      "V_p = 220 V (etkin)",
+      "V_s = 5 V",
+      "N_p = 4400",
+      "Çıkış gücü 10 W"
+    ],
+    "sorular": [
+      {
+        "soru": "İkincil bobin kaç sarımdır?",
+        "birim": "sarım",
+        "formul": "Np*Vs/Vp",
+        "cevap": 100.0,
+        "tolerans": 0.03,
+        "cozum": "N_s = N_p·V_s/V_p = 100.",
+        "ipucu": "V_s/V_p = N_s/N_p."
+      },
+      {
+        "soru": "Çıkış akımı kaç A'dir?",
+        "birim": "A",
+        "formul": "Ps/Vs",
+        "cevap": 2.0,
+        "tolerans": 0.03,
+        "cozum": "I_s = P/V_s = 2 A.",
+        "ipucu": "I = P/V."
+      },
+      {
+        "soru": "Şebekeden çekilen (birincil) akım kaç mA'dir?",
+        "birim": "mA",
+        "formul": "tr.primary_current(Ps, Vp, 1.0)*1e3",
+        "cevap": 45.4545,
+        "tolerans": 0.03,
+        "cozum": "İdeal: V_pI_p = P ⇒ I_p = 45,45 mA.",
+        "ipucu": "Güç korunur."
+      },
+      {
+        "soru": "Şebeke geriliminin tepe değeri kaç V'tur?",
+        "birim": "V",
+        "formul": "ac.peak_from_rms(Vp)",
+        "cevap": 311.127,
+        "tolerans": 0.03,
+        "cozum": "V_maks = √2·220 = 311,1 V.",
+        "ipucu": "V_maks = √2·V_etkin."
+      }
+    ]
+  },
+  {
+    "id": "sc-radyo",
+    "sayfa": "ac_transformer",
+    "kazanim": [
+      "11.2.5.4"
+    ],
+    "baslik": "Radyoyu istasyona ayarlamak",
+    "ikon": "📻",
+    "seviye": "orta",
+    "hikaye": "Bir radyo alıcısı 200 µH'lik bobin ve ayarlı sığaçtan oluşan seri rezonans devresi kullanır. 1 MHz'lik istasyonu dinlemek istiyoruz.",
+    "degiskenler": {
+      "L": 0.0002,
+      "f": 1000000.0,
+      "C2": 1.5e-10
+    },
+    "veriler": [
+      "L = 200 µH",
+      "İstasyon frekansı 1 MHz",
+      "Alternatif sığaç 150 pF"
+    ],
+    "sorular": [
+      {
+        "soru": "1 MHz'de rezonans için sığa kaç pF olmalıdır?",
+        "birim": "pF",
+        "formul": "1/((2*math.pi*f)**2*L)*1e12",
+        "cevap": 126.651,
+        "tolerans": 0.03,
+        "cozum": "f₀ = 1/(2π√(LC)) ⇒ C = 1/((2πf)²L) = 126,7 pF.",
+        "ipucu": "Rezonans formülünü C için çöz."
+      },
+      {
+        "soru": "Sığa 150 pF olsaydı rezonans frekansı kaç kHz olurdu?",
+        "birim": "kHz",
+        "formul": "rlc.resonance_frequency(L, C2)/1e3",
+        "cevap": 918.881,
+        "tolerans": 0.03,
+        "cozum": "f₀ = 1/(2π√(LC)) = 918,9 kHz.",
+        "ipucu": "f₀ = 1/(2π√(LC))."
+      },
+      {
+        "soru": "1 MHz'de bobinin endüktif reaktansı kaç Ω'dur?",
+        "birim": "Ω",
+        "formul": "rlc.inductive_reactance(f, L)",
+        "cevap": 1256.64,
+        "tolerans": 0.03,
+        "cozum": "X_L = 2πfL = 1257 Ω.",
+        "ipucu": "X_L = 2πfL."
+      }
+    ]
+  }
+]
