@@ -1,0 +1,65 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<style>
+ body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#222;background:transparent}
+ #wrap{max-width:680px;margin:auto} canvas{width:100%;height:auto;border:1px solid #cfd8e3;border-radius:12px;touch-action:none;display:block;cursor:crosshair}
+ .bar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;align-items:center;font-size:14px}
+ button{padding:6px 12px;border:1px solid #1f77b4;background:#fff;color:#1f77b4;border-radius:8px;cursor:pointer;font-weight:600}
+ button:hover{background:#1f77b4;color:#fff} label{display:flex;gap:4px;align-items:center} #hud{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+</style></head><body><div id="wrap">
+<div class="bar"><button id="addp">+ Pozitif yük</button><button id="addn">− Negatif yük</button><button id="clear">Temizle</button>
+ <label><input type="checkbox" id="lines" checked> Alan çizgileri</label><label><input type="checkbox" id="pot" checked> Potansiyel bantları</label>
+ <span id="hud"></span></div>
+<canvas id="c" width="640" height="480"></canvas>
+<div style="font-size:13px;opacity:.8;margin-top:4px">Yükü <b>sürükle</b> · <b>çift tıkla</b>: işareti değiştir · <b>tekerlek</b>: büyüklük · <b>Shift+tık</b>: sil.
+ Fare altındaki nokta için V ve |E| yukarıda görünür.</div></div>
+<script>__PHYS__</script>
+<script>
+(function(){
+ const cv=document.getElementById("c"),ctx=cv.getContext("2d");const dpr=window.devicePixelRatio||1;cv.width=640*dpr;cv.height=480*dpr;ctx.scale(dpr,dpr);
+ const W=640,H=480,S=160,UC=1e-6; // piksel/m, µC
+ let charges=__CHARGES__.map(c=>({q:c.q,x:c.x,y:c.y})); let drag=null, mouse=null;
+ let dirty=true, visible=true; const mark=()=>{dirty=true;};
+ new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)mark();}).observe(cv);   // görünmezken hesaplama yok
+ for(const id of ["lines","pot"])document.getElementById(id).addEventListener("change",mark);
+ const toPx=(x,y)=>[W/2+x*S,H/2-y*S], toWorld=(px,py)=>[(px-W/2)/S,(H/2-py)/S];
+ const si=()=>charges.map(c=>({q:c.q*UC,x:c.x,y:c.y}));
+ function pos(ev){const r=cv.getBoundingClientRect();return [(ev.clientX-r.left)*W/r.width,(ev.clientY-r.top)*H/r.height];}
+ function hit(px,py){for(let i=charges.length-1;i>=0;i--){const [cx,cy]=toPx(charges[i].x,charges[i].y);if(Math.hypot(px-cx,py-cy)<22)return i;}return -1;}
+ cv.addEventListener("pointerdown",ev=>{mark();const [px,py]=pos(ev),i=hit(px,py);if(i<0)return;
+  if(ev.shiftKey){charges.splice(i,1);return;} drag=i;cv.setPointerCapture(ev.pointerId);});
+ cv.addEventListener("pointermove",ev=>{mark();const [px,py]=pos(ev);mouse=[px,py];if(drag!==null){const [x,y]=toWorld(px,py);charges[drag].x=Math.max(-1.95,Math.min(1.95,x));charges[drag].y=Math.max(-1.45,Math.min(1.45,y));}});
+ cv.addEventListener("pointerup",()=>{drag=null}); cv.addEventListener("pointerleave",()=>{mouse=null;mark();});
+ cv.addEventListener("dblclick",ev=>{mark();const [px,py]=pos(ev),i=hit(px,py);if(i>=0)charges[i].q=-charges[i].q;});
+ cv.addEventListener("wheel",ev=>{mark();const [px,py]=pos(ev),i=hit(px,py);if(i<0)return;ev.preventDefault();
+  const s=Math.sign(charges[i].q)||1;let m=Math.abs(charges[i].q)+(ev.deltaY<0?0.5:-0.5);m=Math.max(0.5,Math.min(10,m));charges[i].q=s*m;},{passive:false});
+ const add=s=>{mark();if(charges.length<8)charges.push({q:s*3,x:(Math.random()-.5)*2,y:(Math.random()-.5)*1.5});};
+ document.getElementById("addp").onclick=()=>add(1);document.getElementById("addn").onclick=()=>add(-1);document.getElementById("clear").onclick=()=>{charges=[];mark();};
+ function color(t){const a=Math.abs(t),r=t>0?255:255-a*200,b=t<0?255:255-a*200,g=255-a*170;return "rgba("+Math.round(r)+","+Math.round(g)+","+Math.round(b)+",.62)";}
+ function lines(){
+  const cs=si(); if(!cs.length)return; const pos_=cs.filter(c=>c.q>0), src=pos_.length?pos_:cs.filter(c=>c.q<0), dir=pos_.length?1:-1;
+  ctx.strokeStyle="rgba(30,30,30,.8)";ctx.lineWidth=1.2;
+  for(const c of src){for(let k=0;k<16;k++){const a=2*Math.PI*k/16+0.2;let x=c.x+0.1*Math.cos(a),y=c.y+0.1*Math.sin(a);ctx.beginPath();ctx.moveTo(...toPx(x,y));
+   for(let n=0;n<700;n++){
+    const f=(x,y)=>{const e=PHYS.fieldAt(x,y,cs,0.02),m=Math.hypot(e[0],e[1])||1;return [dir*e[0]/m,dir*e[1]/m];};
+    const h=0.02,k1=f(x,y),k2=f(x+h/2*k1[0],y+h/2*k1[1]);x+=h*k2[0];y+=h*k2[1];
+    if(Math.abs(x)>2||Math.abs(y)>1.5)break; ctx.lineTo(...toPx(x,y));
+    if(n===50||n%160===159){ctx.stroke();const p=toPx(x,y);ctx.save();ctx.translate(p[0],p[1]);ctx.rotate(Math.atan2(-k2[1],k2[0]));ctx.fillStyle="#222";ctx.beginPath();ctx.moveTo(5,0);ctx.lineTo(-4,3.5);ctx.lineTo(-4,-3.5);ctx.fill();ctx.restore();ctx.beginPath();ctx.moveTo(p[0],p[1]);}
+    if(cs.some(o=>o!==c&&o.q*c.q<0&&Math.hypot(x-o.x,y-o.y)<0.07))break;}
+   ctx.stroke();}}
+ }
+ function frame(){
+  if(!visible||!dirty){requestAnimationFrame(frame);return;}
+  dirty=false;
+  ctx.clearRect(0,0,W,H);const cs=si();
+  if(document.getElementById("pot").checked&&cs.length){const cell=8;for(let px=0;px<W;px+=cell)for(let py=0;py<H;py+=cell){
+    const [x,y]=toWorld(px+cell/2,py+cell/2),t=Math.round(Math.tanh(PHYS.potentialAt(x,y,cs,0.05)/12000)*7)/7;ctx.fillStyle=color(t);ctx.fillRect(px,py,cell,cell);}}
+  if(document.getElementById("lines").checked)lines();
+  for(const c of charges){const [px,py]=toPx(c.x,c.y),r=15+Math.abs(c.q)*1.5;ctx.fillStyle=c.q>0?"#d62728":"#1f77b4";ctx.beginPath();ctx.arc(px,py,r,0,7);ctx.fill();
+   ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.stroke();ctx.fillStyle="#fff";ctx.font="bold 12px system-ui";ctx.textAlign="center";ctx.fillText((c.q>0?"+":"−")+Math.abs(c.q).toFixed(1),px,py+4);ctx.textAlign="left";}
+  const hud=document.getElementById("hud");
+  if(mouse&&cs.length){const [x,y]=toWorld(...mouse),e=PHYS.fieldAt(x,y,cs,0.05),v=PHYS.potentialAt(x,y,cs,0.05);hud.textContent="V = "+(v/1e3).toFixed(2)+" kV   |E| = "+(Math.hypot(e[0],e[1])/1e3).toFixed(2)+" kN/C";}else hud.textContent="";
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+})();
+</script></body></html>

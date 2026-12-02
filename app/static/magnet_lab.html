@@ -1,0 +1,84 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<style>
+ body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#222;background:transparent}
+ #wrap{max-width:720px;margin:auto} canvas{width:100%;height:auto;border:1px solid #cfd8e3;border-radius:12px;background:#fbfdff;touch-action:none;display:block}
+ .bar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;align-items:center;font-size:14px}
+ button{padding:6px 12px;border:1px solid #1f77b4;background:#fff;color:#1f77b4;border-radius:8px;cursor:pointer;font-weight:600}
+ button:hover{background:#1f77b4;color:#fff} label{display:flex;gap:4px;align-items:center}
+ #hud{font-variant-numeric:tabular-nums;margin-left:auto;font-weight:600}
+</style></head><body><div id="wrap">
+<div class="bar">
+ <button id="drop">▶ Bırak (serbest düşüş)</button><button id="flip">⇅ Kutupları ters çevir</button><button id="reset">↺ Sıfırla</button>
+ <label><input type="checkbox" id="slow" checked> Yavaş düşür (EMK küçülür)</label>
+ <span id="hud"></span></div>
+<canvas id="c" width="700" height="520"></canvas>
+<div style="font-size:13px;opacity:.8;margin-top:4px">Mıknatısı fareyle/parmakla yukarı-aşağı sürükle. EMK, akının <b>değişim hızına</b> bağlıdır: durunca ε = 0.</div>
+</div>
+<script>__PHYS__</script>
+<script>
+(function(){
+ const N=__N__, M0=__M__, A=__A__, G=9.81;
+ const cv=document.getElementById("c"), ctx=cv.getContext("2d");
+ const dpr=window.devicePixelRatio||1; cv.width=700*dpr; cv.height=520*dpr; ctx.scale(dpr,dpr);
+ const CX=120, CY=270, SC=1600, ZMAX=0.15, MAG_H=48, MAG_W=24, WIN=6.0;
+ let z=ZMAX*0.85, vz=0, sign=1, dragging=false, dropping=false, scaleE=0.02;
+ const hist=[]; // {t, phi, e}
+ const phiPeak=Math.abs(PHYS.dipoleFlux(M0,A,0))*1.15;
+ const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+ const now=()=>performance.now()/1000;
+ function pos(ev){const r=cv.getBoundingClientRect();return {x:(ev.clientX-r.left)*700/r.width,y:(ev.clientY-r.top)*520/r.height};}
+ cv.addEventListener("pointerdown",ev=>{const p=pos(ev);const my=CY-z*SC;
+  if(Math.abs(p.x-CX)<MAG_W+8&&Math.abs(p.y-my)<MAG_H/2+10){dragging=true;dropping=false;vz=0;cv.setPointerCapture(ev.pointerId);}});
+ cv.addEventListener("pointermove",ev=>{if(!dragging)return;z=clamp((CY-pos(ev).y)/SC,-ZMAX,ZMAX);});
+ const stop=()=>{dragging=false}; cv.addEventListener("pointerup",stop); cv.addEventListener("pointercancel",stop);
+ document.getElementById("drop").onclick=()=>{if(z<ZMAX*0.2)z=ZMAX*0.9;dropping=true;vz=0;};
+ document.getElementById("flip").onclick=()=>{sign=-sign;};
+ document.getElementById("reset").onclick=()=>{z=ZMAX*0.85;vz=0;dropping=false;sign=1;hist.length=0;scaleE=0.02;};
+ let last=now(), visible=true;
+ new IntersectionObserver(es=>{visible=es[0].isIntersecting;}).observe(cv);   // görünmezken hesaplama yok
+ function step(){
+  if(!visible){last=now();requestAnimationFrame(step);return;}
+  const t=now(), dt=Math.min(t-last,0.05); last=t;
+  if(dropping&&!dragging){const g=document.getElementById("slow").checked?G*0.04:G; vz-=g*dt; z+=vz*dt; if(z<-ZMAX){z=-ZMAX;vz=0;dropping=false;}}
+  const phi=sign*PHYS.dipoleFlux(M0,A,z);
+  hist.push({t:t,phi:phi}); while(hist.length&&t-hist[0].t>WIN)hist.shift();
+  const e=PHYS.emfFromHistory(hist,N,0.03);
+  hist[hist.length-1].e=e;
+  scaleE=Math.max(0.02,scaleE*0.995,Math.abs(e)*1.1);
+  draw(phi,e); requestAnimationFrame(step);
+ }
+ function plot(x0,y0,w,h,key,scale,color,label,unit,mult){
+  ctx.strokeStyle="#d5dde8";ctx.lineWidth=1;ctx.strokeRect(x0,y0,w,h);
+  ctx.beginPath();ctx.moveTo(x0,y0+h/2);ctx.lineTo(x0+w,y0+h/2);ctx.stroke();
+  ctx.fillStyle="#555";ctx.font="12px system-ui";ctx.fillText(label+" ("+unit+")  ±"+(scale*mult).toPrecision(2),x0+6,y0+14);
+  ctx.strokeStyle=color;ctx.lineWidth=2.2;ctx.beginPath();let first=true;const t=now();
+  for(const p of hist){if(p[key]===undefined)continue;const X=x0+w-(t-p.t)/WIN*w,Y=y0+h/2-clamp(p[key]/scale,-1,1)*(h/2-4);
+   if(first){ctx.moveTo(X,Y);first=false}else ctx.lineTo(X,Y);}
+  ctx.stroke();
+ }
+ function draw(phi,e){
+  ctx.clearRect(0,0,700,520);
+  // halka (arka yarı açık, ön yarı koyu) ve iletken uçlar
+  const rx=A*SC; ctx.lineWidth=5;
+  ctx.strokeStyle="rgba(230,138,0,.35)";ctx.beginPath();ctx.ellipse(CX,CY,rx,11,0,Math.PI,2*Math.PI);ctx.stroke();
+  // mıknatıs
+  const my=CY-z*SC; ctx.lineWidth=2;ctx.strokeStyle="#111";
+  ctx.fillStyle=sign>0?"#d62728":"#1f77b4";ctx.fillRect(CX-MAG_W/2,my-MAG_H/2,MAG_W,MAG_H/2);ctx.strokeRect(CX-MAG_W/2,my-MAG_H/2,MAG_W,MAG_H/2);
+  ctx.fillStyle=sign>0?"#1f77b4":"#d62728";ctx.fillRect(CX-MAG_W/2,my,MAG_W,MAG_H/2);ctx.strokeRect(CX-MAG_W/2,my,MAG_W,MAG_H/2);
+  ctx.fillStyle="#fff";ctx.font="bold 14px system-ui";ctx.textAlign="center";ctx.fillText(sign>0?"N":"S",CX,my-MAG_H/4+5);ctx.fillText(sign>0?"S":"N",CX,my+MAG_H/4+5);ctx.textAlign="left";
+  ctx.strokeStyle="#e68a00";ctx.lineWidth=5;ctx.beginPath();ctx.ellipse(CX,CY,rx,11,0,0,Math.PI);ctx.stroke();
+  ctx.fillStyle="#e68a00";for(const sx of [-rx,rx]){ctx.beginPath();ctx.arc(CX+sx,CY,6,0,7);ctx.fill();}
+  ctx.fillStyle="#555";ctx.font="12px system-ui";ctx.fillText("halka (N="+N+")",CX-34,CY+36);
+  // galvanometre
+  const gx=120,gy=500,gr=70; ctx.strokeStyle="#999";ctx.lineWidth=2;ctx.beginPath();ctx.arc(gx,gy,gr,Math.PI*1.15,Math.PI*1.85);ctx.stroke();
+  const ang=-Math.PI/2+clamp(e/scaleE,-1,1)*1.0; ctx.strokeStyle=Math.abs(e)<scaleE*0.03?"#555":"#d62728";ctx.lineWidth=3;
+  ctx.beginPath();ctx.moveTo(gx,gy);ctx.lineTo(gx+gr*0.92*Math.cos(ang),gy+gr*0.92*Math.sin(ang));ctx.stroke();
+  ctx.fillStyle="#555";ctx.font="12px system-ui";ctx.fillText("galvanometre",gx-36,gy+16);
+  // grafikler
+  plot(260,20,430,220,"phi",phiPeak,"#9467bd","Φ(t)","µWb",1e6);
+  plot(260,280,430,220,"e",scaleE,"#d62728","ε(t)","mV",1e3);
+  document.getElementById("hud").textContent="z = "+(z*100).toFixed(1)+" cm   Φ = "+(phi*1e6).toFixed(1)+" µWb   ε = "+(e*1e3).toFixed(1)+" mV";
+ }
+ requestAnimationFrame(step);
+})();
+</script></body></html>
